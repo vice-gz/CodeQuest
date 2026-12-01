@@ -5,7 +5,7 @@
   "ordinal": 5,
   "concepto": "sintaxis, errores, mensajes del sistema",
   "concepto_evaluado": "errores_de_sintaxis",
-  "narrativa": "Robot1 recibe órdenes mal escritas. Los mensajes de error no son castigos: son información.",
+  "narrativa": "Nix recibe órdenes mal escritas. Los mensajes de error no son castigos: son información.",
   "ensena": [],
   "fases": [
     {
@@ -53,8 +53,8 @@
       "id": "5.3",
       "tipo": "PREDECIR",
       "titulo": "¿Qué error tiene?",
-      "enunciado": "¿Qué falla en robot1.volar(3)?",
-      "codigoInicial": "robot1.volar(3)",
+      "enunciado": "¿Qué falla en nix.volar(3)?",
+      "codigoInicial": "nix.volar(3)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar"
@@ -66,7 +66,7 @@
         },
         {
           "id": "b",
-          "texto": "El método volar() no existe en Robot1"
+          "texto": "El método volar() no existe en Nix"
         },
         {
           "id": "c",
@@ -79,7 +79,7 @@
       },
       "retroalimentacion": "Correcto: es un error semántico, no de sintaxis. La línea está bien escrita pero pide algo que no existe.",
       "pistas": [
-        "Abre el Diccionario y revisa qué instrucciones conoce Robot1."
+        "Abre el Diccionario y revisa qué instrucciones conoce Nix."
       ]
     },
     {
@@ -87,8 +87,8 @@
       "tipo": "DEBUG",
       "titulo": "Corrige el método",
       "enunciado": "Cambia volar() por la instrucción real, y añade lo necesario para llegar a la meta en (3,1).",
-      "codigoInicial": "robot1.volar(3)",
-      "solucionReferencia": "robot1.avanzar(3)\nrobot1.girar(\"sur\")\nrobot1.avanzar(1)",
+      "codigoInicial": "nix.volar(3)",
+      "solucionReferencia": "nix.avanzar(3)\nnix.girar(\"sur\")\nnix.avanzar(1)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar",
@@ -101,12 +101,12 @@
           1
         ]
       },
-      "retroalimentacion": "SEM_002 resuelto: Robot1 solo entiende los métodos de su manual.",
+      "retroalimentacion": "SEM_002 resuelto: Nix solo entiende los métodos de su manual.",
       "pistas": [
         "El método correcto para moverse es avanzar.",
         "La meta está una fila más abajo: usa girar(\"sur\")."
       ],
-      "mensajeNoLogrado": "Robot1 debe terminar en (3,1).",
+      "mensajeNoLogrado": "Nix debe terminar en (3,1).",
       "max_lineas_recomendadas": 3
     }
   ],

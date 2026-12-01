@@ -23,6 +23,9 @@ export const PAL = {
   pizarra: "#333c57",
   rosa: "#ff8fb8",
   rosaClaro: "#ffc2d9",
+  morado: "#7c3aed",
+  moradoOscuro: "#2a1858",
+  lila: "#a855f7",
 };
 
 /** Lienzo auxiliar pequeño. Devuelve null donde no existe `document` (pruebas): quien lo use debe tolerarlo. */
@@ -108,50 +111,50 @@ export function escribir(ctx, texto, x, y, color = PAL.blanco, escala = 1) {
 // ---------------------------------------------------------------- Nix, el ajolote cósmico (16×16)
 const NIX_BASE = [
   "................",
-  "..C..........C..",
-  ".CC...DDDD...CC.",
-  "CCC..DPPPPD..CCC",
-  ".CC.DPPPPPPD.CC.",
-  "..C.DPPPPPPD.C..",
-  "...DPPPPPPPPD...",
-  "...DPPPPPPPPD...",
-  "...DPPPPPPPPD...",
-  "...DPPPPPPPPD...",
-  "...DPPPPPPPPD...",
-  "....DPPPPPPD....",
-  ".....DDPPDD.....",
-  "......DDDD......",
-  "................",
+  ".C............C.",
+  "..L...DDDD...L..",
+  "C.LL.DMMMMD.LL.C",
+  ".LL.DMMMMMMD.LL.",
+  "C.L.DMMCCMMD.L.C",
+  ".LL.DMMWWMMD.LL.",
+  "...DMMMCCMMMD...",
+  "...DMMMMMMMMD...",
+  "...DMMMMMMMMD...",
+  "...DMMMMMMMMD...",
+  "....DMMMMMMD....",
+  ".....DDCCDD.....",
+  "......DCCD......",
+  ".......DD.......",
   "................",
 ];
-const NIX_CLAVES = { C: PAL.cian, D: PAL.vino, P: PAL.rosa };
+const NIX_CLAVES = { C: PAL.cian, D: PAL.moradoOscuro, M: PAL.morado, L: PAL.lila, W: PAL.blanco };
 
 // Cada expresión añade píxeles [x, y, color] sobre el cuerpo.
-const K = PAL.negro;
+const C = PAL.cian;
 const W = PAL.blanco;
-const M = PAL.rojo;
+const E = PAL.lila;
 const NIX_CARAS = {
   normal: [
-    [5, 7, K], [6, 7, K], [5, 8, K], [6, 8, W],
-    [9, 7, K], [10, 7, K], [9, 8, W], [10, 8, K],
-    [7, 10, M], [8, 10, M],
+    [5, 8, C], [6, 8, W], [5, 9, C], [6, 9, C],
+    [9, 8, W], [10, 8, C], [9, 9, C], [10, 9, C],
+    [7, 10, W], [8, 10, W],
   ],
   feliz: [
-    [5, 8, K], [6, 7, K], [7, 8, K],
-    [8, 8, K], [9, 7, K], [10, 8, K],
-    [4, 9, PAL.rosaClaro], [11, 9, PAL.rosaClaro],
-    [6, 10, M], [7, 11, M], [8, 11, M], [9, 10, M],
+    [5, 9, C], [6, 8, C], [7, 9, C],
+    [8, 9, C], [9, 8, C], [10, 9, C],
+    [4, 10, E], [11, 10, E],
+    [6, 10, W], [7, 11, W], [8, 11, W], [9, 10, W],
   ],
   preocupado: [
-    [5, 6, K], [6, 6, K], [9, 6, K], [10, 6, K],
-    [5, 7, K], [6, 7, K], [5, 8, K], [6, 8, W],
-    [9, 7, K], [10, 7, K], [9, 8, W], [10, 8, K],
-    [7, 10, M], [8, 10, M], [6, 11, M], [9, 11, M],
+    [5, 7, PAL.moradoOscuro], [6, 7, PAL.moradoOscuro], [9, 7, PAL.moradoOscuro], [10, 7, PAL.moradoOscuro],
+    [5, 8, C], [6, 8, W], [5, 9, C], [6, 9, C],
+    [9, 8, W], [10, 8, C], [9, 9, C], [10, 9, C],
+    [7, 10, W], [8, 10, W], [6, 11, W], [9, 11, W],
     [13, 5, PAL.cian], [13, 6, PAL.cian],
   ],
   parpadeo: [
-    [5, 8, K], [6, 8, K], [9, 8, K], [10, 8, K],
-    [7, 10, M], [8, 10, M],
+    [5, 9, C], [6, 9, C], [9, 9, C], [10, 9, C],
+    [7, 10, W], [8, 10, W],
   ],
 };
 

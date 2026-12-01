@@ -404,7 +404,7 @@ async function cargarFase(indice) {
 
 function mensajeSalidaVacia() {
   return escenario.tipo === "laboratorio"
-    ? "Aquí verás lo que muestre print() y lo que diga Robot1."
+    ? "Aquí verás lo que muestre print() y lo que diga Nix."
     : "Aquí verás lo que muestre print().";
 }
 
@@ -629,7 +629,7 @@ async function elegirTarjeta(id) {
       await escenario.chocar(tarjeta.accion);
       await repo.registrarIntentoFase(mundoActualId, nivelActualId, faseData.id, { codigo });
       await guardarEjecucion({ mundoId: mundoActualId, nivelId: nivelActualId, faseId: faseData.id, codigo, resultado: RESULTADO_OBJETIVO_NO_ALCANZADO });
-      feedback.mostrarObjetivoNoAlcanzado(faseData.mensajeNoLogrado || "Esa tarjeta no iba todavía: ¡Robot1 chocó! Piensa qué tiene que pasar primero e inténtalo de nuevo.");
+      feedback.mostrarObjetivoNoAlcanzado(faseData.mensajeNoLogrado || "Esa tarjeta no iba todavía: ¡Nix chocó! Piensa qué tiene que pasar primero e inténtalo de nuevo.");
       ordenElegido = [];
       panelTarjetas.reiniciar();
       escenario.reiniciar();
@@ -886,7 +886,7 @@ async function completarFaseActual(codigo, tiempoMs) {
         estrellasMax: nivelesDelMundo.length * 3,
         narrativa:
           nivelData.narrativaSiguienteMundo ||
-          `¡Completaste el Mundo ${mundoActualId}! Pronto habrá más retos para Robot1.`,
+          `¡Completaste el Mundo ${mundoActualId}! Pronto habrá más retos para Nix.`,
         nombreSiguiente: mundoSiguiente ? mundoSiguiente.nombre : null,
         enlacePerfil: ModoDemo.activo() ? null : "perfil.html",
         consejo,

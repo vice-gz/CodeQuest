@@ -309,7 +309,7 @@ video {
     padding: 0 22px;
     border-radius: 27px;
     font-size: 1.1rem;
-    box-shadow: 0 5px 0 #0f8a3e, 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 22px -2px rgba(34, 224, 107, 0.7);
+    box-shadow: 0 5px 0 #007B99, 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 22px -2px rgba(0, 229, 255, 0.72);
   }
 
   .contenedor-nivel #btn-ejecutar .atajo {

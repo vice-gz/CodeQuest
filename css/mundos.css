@@ -20,8 +20,8 @@
   margin-bottom: 28px;
   padding: 22px 26px;
   border-radius: 20px;
-  background: linear-gradient(135deg, rgba(24, 34, 70, 0.85), rgba(12, 18, 40, 0.92));
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(135deg, rgba(42, 33, 72, 0.88), rgba(18, 14, 36, 0.95));
+  border: 1.5px solid var(--borde-panel);
   box-shadow: var(--sombra-panel);
 }
 
@@ -65,12 +65,12 @@
   flex-direction: column;
   overflow: hidden;
   border-radius: 22px;
-  background: linear-gradient(165deg, rgba(22, 31, 64, 0.92) 0%, rgba(12, 17, 36, 0.96) 100%);
+  background: linear-gradient(165deg, rgba(30, 24, 54, 0.95) 0%, rgba(18, 14, 36, 0.98) 100%);
   border: 2px solid var(--mundo-acento);
   box-shadow:
     0 0 0 1px rgba(0, 0, 0, 0.45),
     0 16px 38px -12px var(--mundo-glow),
-    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+    inset 0 1px 0 rgba(226, 217, 243, 0.12);
   color: var(--mundo-acento);
   transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
@@ -197,19 +197,20 @@
 }
 
 .mundo-temas li {
-  padding: 3px 10px;
+  padding: 4px 11px;
   border-radius: 999px;
-  background: rgba(10, 15, 34, 0.8);
+  background: rgba(18, 14, 36, 0.85);
   border: 1px solid color-mix(in srgb, var(--mundo-acento) 38%, var(--borde));
   font-size: 0.75rem;
   font-weight: 500;
+  color: var(--texto-principal);
 }
 
 .mundo-barra {
-  height: 11px;
+  height: 10px;
   border-radius: 999px;
-  background: #080c1c;
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: var(--fondo-editor);
+  border: 1px solid rgba(226, 217, 243, 0.08);
   overflow: hidden;
 }
 
@@ -252,14 +253,31 @@
 }
 
 .mundo-entrar {
+  width: 100%;
   margin-top: auto;
+  padding: 12px 20px;
   text-align: center;
   text-decoration: none;
+  color: #060914;
+  border-color: rgba(255, 255, 255, 0.2);
   background: linear-gradient(135deg, var(--mundo-acento), var(--mundo-acento-2, var(--mundo-acento)));
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45), 0 8px 22px -6px var(--mundo-glow);
+}
+
+.mundo-entrar:hover:not(:disabled) {
+  filter: brightness(1.07);
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.45), 0 12px 28px -4px var(--mundo-glow);
+}
+
+.mundo-entrar:active:not(:disabled) {
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.45);
 }
 
 .mundo-entrar:disabled {
-  background: transparent;
+  background: rgba(42, 33, 72, 0.45);
+  border: 1.5px dashed var(--borde-panel);
+  color: var(--texto-muted);
+  box-shadow: none;
 }
 
 .mapa-leyenda {
@@ -269,8 +287,8 @@
   margin: 28px 0 0;
   padding: 12px 18px;
   border-radius: 12px;
-  background: rgba(12, 18, 40, 0.6);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: rgba(30, 24, 54, 0.72);
+  border: 1px solid var(--borde-suave);
   font-size: 0.85rem;
   color: var(--texto-muted);
 }
@@ -475,8 +493,8 @@ body.modo-sandbox .boton-mapa {
 .modal-bienvenida .bienvenida-puntos li {
   padding: 8px 14px;
   border-radius: 10px;
-  background: rgba(10, 15, 34, 0.68);
-  border: 1px solid rgba(255, 255, 255, 0.07);
+  background: rgba(18, 14, 36, 0.78);
+  border: 1px solid var(--borde-suave);
   color: var(--texto-muted);
   font-size: 0.88rem;
 }
@@ -505,26 +523,26 @@ body.modo-sandbox .boton-mapa {
 }
 
 .modal-acciones-bienvenida .boton-bienvenida-empezar {
-  background: linear-gradient(135deg, #22f57a 0%, #00e5a3 100%);
-  color: #031c0d;
-  border-color: transparent;
-  box-shadow: 0 4px 0 #0c7a38, 0 8px 24px -4px rgba(34, 245, 122, 0.55);
+  background: linear-gradient(135deg, var(--acento-cian) 0%, #38f9c4 100%);
+  color: #051118;
+  border-color: rgba(255, 255, 255, 0.24);
+  box-shadow: 0 4px 0 #007B99, 0 8px 24px -4px rgba(0, 229, 255, 0.55);
 }
 
 .modal-acciones-bienvenida .boton-bienvenida-empezar:hover:not(:disabled) {
-  background: linear-gradient(135deg, #4aff95 0%, #22f5b8 100%);
-  box-shadow: 0 6px 0 #0c7a38, 0 12px 28px -2px rgba(34, 245, 122, 0.72);
+  background: linear-gradient(135deg, #4df0ff 0%, #65ffd6 100%);
+  box-shadow: 0 6px 0 #007B99, 0 12px 28px -2px rgba(0, 229, 255, 0.72);
 }
 
 .modal-acciones-bienvenida .boton-bienvenida-conceptos {
-  background: rgba(34, 45, 78, 0.85);
-  border: 1.5px solid rgba(160, 180, 230, 0.28);
-  color: #d8e2ff;
+  background: linear-gradient(180deg, #322756 0%, var(--barra-titulo) 100%);
+  border: 1.5px solid var(--borde-panel);
+  color: var(--texto-principal);
   box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45);
 }
 
 .modal-acciones-bienvenida .boton-bienvenida-conceptos:hover:not(:disabled) {
-  background: rgba(46, 60, 102, 0.95);
+  background: #3A2D66;
   border-color: var(--teoria-acento);
   color: #ffffff;
 }
@@ -782,12 +800,12 @@ body.modo-sandbox .boton-mapa {
   flex-wrap: wrap;
   align-items: center;
   margin: -20px -22px 14px;
-  padding: 13px 22px;
+  padding: 11px 18px;
   /* Sin backdrop-filter: además de costoso, convertía este encabezado en el «contenedor» del botón ▶ Ejecutar flotante del celular
-     (position: fixed) y el botón dejaba de quedar al pie de la pantalla. El fondo es casi opaco, así que no cambia lo que se ve. */
-  background: rgba(16, 23, 50, 0.97);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 16px 16px 0 0;
+     (position: fixed) y el botón dejaba de quedar al pie de la pantalla. */
+  background: linear-gradient(90deg, var(--barra-titulo) 0%, #372A5E 100%);
+  border-bottom: 2px solid var(--borde-panel);
+  border-radius: 12px 12px 0 0;
 }
 
 .encabezado-titulo {
@@ -800,59 +818,6 @@ body.modo-sandbox .boton-mapa {
   display: flex;
   flex-wrap: wrap;
   gap: 9px;
-}
-
-/* Verde neón vibrante para la acción principal ▶ Ejecutar */
-.boton-ejecutar {
-  background: linear-gradient(135deg, #22f57a 0%, #00e5a3 100%);
-  color: #031c0d;
-  font-weight: 800;
-  padding: 11px 22px;
-  font-size: 0.98rem;
-  box-shadow: 0 4px 0 #0c7a38, 0 0 22px -3px rgba(34, 245, 122, 0.72);
-}
-
-.boton-ejecutar:hover:not(:disabled) {
-  background: linear-gradient(135deg, #4aff95 0%, #22f5b8 100%);
-  box-shadow: 0 6px 0 #0c7a38, 0 0 28px -1px rgba(34, 245, 122, 0.9);
-}
-
-.boton-ejecutar:active:not(:disabled) {
-  box-shadow: 0 1px 0 #0c7a38;
-}
-
-.boton-ejecutar:disabled {
-  background: #14532d;
-  color: #86b79a;
-  box-shadow: 0 4px 0 #0b2e1a;
-  cursor: progress;
-}
-
-.boton-ejecutar .atajo {
-  margin-left: 6px;
-  padding: 2px 7px;
-  border-radius: 6px;
-  background: rgba(3, 28, 13, 0.2);
-  border: 1px solid rgba(3, 28, 13, 0.35);
-  font-family: var(--fuente-mono);
-  font-size: 0.68rem;
-  font-weight: 700;
-}
-
-.boton-reiniciar {
-  background: var(--panel-alt);
-  color: var(--texto);
-  border: 1.5px solid var(--borde);
-}
-
-.boton-reiniciar:hover:not(:disabled) {
-  border-color: var(--mundo-acento, var(--teal));
-}
-
-@media (max-width: 520px) {
-  .boton-ejecutar .atajo {
-    display: none;
-  }
 }
 
 /* ---------------------------------------------------------------- Glosario con buscador */

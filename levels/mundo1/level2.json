@@ -5,17 +5,17 @@
   "ordinal": 2,
   "concepto": "secuencia, orden, estructura básica",
   "concepto_evaluado": "secuencia",
-  "narrativa": "Robot1 da sus primeros pasos por un pasillo recto de la instalación.",
+  "narrativa": "Nix da sus primeros pasos por un pasillo recto de la instalación.",
   "ensena": [
-    "robot1.avanzar(n)"
+    "nix.avanzar(n)"
   ],
   "fases": [
     {
       "id": "2.1",
       "tipo": "EXPLORAR",
-      "titulo": "Robot1 se mueve",
-      "enunciado": "Esta es una instrucción nueva: robot1.avanzar(n) mueve a Robot1 n casillas hacia donde mira. Ejecútala y observa el panel de Estado.",
-      "codigoInicial": "robot1.avanzar(1)",
+      "titulo": "Nix se mueve",
+      "enunciado": "Esta es una instrucción nueva: nix.avanzar(n) mueve a Nix n casillas hacia donde mira. Ejecútala y observa el panel de Estado.",
+      "codigoInicial": "nix.avanzar(1)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar"
@@ -23,7 +23,7 @@
       "validacion": {
         "tipo": "ejecutado"
       },
-      "retroalimentacion": "Robot1 avanzó 1 casilla. El número entre paréntesis decide cuántas.",
+      "retroalimentacion": "Nix avanzó 1 casilla. El número entre paréntesis decide cuántas.",
       "pistas": [
         "Solo presiona ▶ Ejecutar y mira cómo cambia la posición."
       ]
@@ -32,9 +32,9 @@
       "id": "2.2",
       "tipo": "MODIFICAR",
       "titulo": "Llega a la estación",
-      "enunciado": "Cambia el número para que Robot1 llegue justo a la casilla 4.",
-      "codigoInicial": "robot1.avanzar(1)",
-      "solucionReferencia": "robot1.avanzar(4)",
+      "enunciado": "Cambia el número para que Nix llegue justo a la casilla 4.",
+      "codigoInicial": "nix.avanzar(1)",
+      "solucionReferencia": "nix.avanzar(4)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar"
@@ -48,7 +48,7 @@
       },
       "retroalimentacion": "El argumento controla la distancia sin cambiar la instrucción.",
       "pistas": [
-        "Robot1 empieza en la casilla 0.",
+        "Nix empieza en la casilla 0.",
         "Cuenta las casillas hasta la estrella."
       ],
       "max_lineas_recomendadas": 1
@@ -59,7 +59,7 @@
       "titulo": "Una detrás de otra",
       "enunciado": "Escribe DOS instrucciones: que avance 2 casillas y luego 3 más. Se ejecutan en orden, de arriba hacia abajo.",
       "codigoInicial": "",
-      "solucionReferencia": "robot1.avanzar(2)\nrobot1.avanzar(3)",
+      "solucionReferencia": "nix.avanzar(2)\nnix.avanzar(3)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar"

@@ -41,9 +41,9 @@ export const NIVEL_SANDBOX = {
     {
       id: "L.1",
       tipo: "LIBRE",
-      titulo: "Experimenta con Robot1",
+      titulo: "Experimenta con Nix",
       enunciado:
-        "Escribe cualquier programa y presiona ▶ Ejecutar. Puedes mover a Robot1 por la cuadrícula de 10×10, usar variables, pedir datos con input() y mostrar resultados con print(). Nada de esto se guarda.",
+        "Escribe cualquier programa y presiona ▶ Ejecutar. Puedes mover a Nix por la cuadrícula de 10×10, usar variables, pedir datos con input() y mostrar resultados con print(). Nada de esto se guarda.",
       codigoInicial: "",
       instruccionesPermitidas: INSTRUCCIONES_SANDBOX,
       metodosPermitidos: METODOS_SANDBOX,

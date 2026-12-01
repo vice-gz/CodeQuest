@@ -66,8 +66,8 @@
   gap: 3px;
   padding: 16px 18px;
   border-radius: 14px;
-  background: linear-gradient(160deg, rgba(24, 34, 70, 0.9), rgba(10, 15, 34, 0.92));
-  border: 1px solid rgba(0, 245, 212, 0.22);
+  background: linear-gradient(160deg, rgba(42, 33, 72, 0.85), rgba(18, 14, 36, 0.94));
+  border: 1px solid rgba(0, 229, 255, 0.25);
   box-shadow: 0 8px 22px -10px rgba(0, 0, 0, 0.55);
 }
 

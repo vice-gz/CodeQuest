@@ -132,10 +132,10 @@
     {
       "id": "49.4",
       "tipo": "RESOLVER",
-      "titulo": "Una máquina con el robot",
-      "enunciado": "La máquina paso() ya está definida: avanza 1 casilla. Úsala dentro de un ciclo for para que Robot1 llegue a la bandera, en la casilla (5,0).",
-      "codigoInicial": "def paso():\n    robot1.avanzar(1)",
-      "solucionReferencia": "def paso():\n    robot1.avanzar(1)\nfor i in range(5):\n    paso()",
+      "titulo": "Una máquina con Nix",
+      "enunciado": "La máquina paso() ya está definida: avanza 1 casilla. Úsala dentro de un ciclo for para que Nix llegue a la bandera, en la casilla (5,0).",
+      "codigoInicial": "def paso():\n    nix.avanzar(1)",
+      "solucionReferencia": "def paso():\n    nix.avanzar(1)\nfor i in range(5):\n    paso()",
       "instruccionesPermitidas": [
         "print",
         "asignacion",
@@ -187,9 +187,9 @@
       "pistas": [
         "for i in range(5): y dentro paso()"
       ],
-      "mensajeNoLogrado": "Robot1 debe llegar a (5,0) llamando a paso() cinco veces dentro de un for.",
+      "mensajeNoLogrado": "Nix debe llegar a (5,0) llamando a paso() cinco veces dentro de un for.",
       "solucionesIncorrectas": [
-        "def paso():\n    robot1.avanzar(1)\nrobot1.avanzar(5)"
+        "def paso():\n    nix.avanzar(1)\nnix.avanzar(5)"
       ]
     }
   ]

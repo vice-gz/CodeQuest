@@ -22,13 +22,13 @@ export const PASOS_NIVEL_0 = [
     selector: ".panel-codigo",
     pestana: "jugar",
     titulo: "Tu Algoritmo",
-    texto: "Haz clic en las tarjetas en orden para programar a Robot1",
+    texto: "Haz clic en las tarjetas en orden para guiar a Nix",
   },
   {
     selector: ".panel-mundo",
     pestana: "jugar",
     titulo: "Pasillo 2D",
-    texto: "Mira cómo Robot1 ejecuta tus pasos",
+    texto: "Mira cómo Nix ejecuta tus pasos",
   },
 ];
 
@@ -56,7 +56,7 @@ export const PASOS_GENERAL = [
     selector: "#btn-ejecutar",
     pestana: "jugar",
     titulo: "Botón Ejecutar",
-    texto: "Presiona aquí para que Robot1 haga lo que escribiste",
+    texto: "Presiona aquí para que Nix haga lo que escribiste",
   },
   {
     selector: ".panel-salida",

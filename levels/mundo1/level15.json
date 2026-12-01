@@ -3,9 +3,9 @@
   "mundo": 1,
   "nombre": "El Puente de Datos",
   "ordinal": 16,
-  "concepto": "input(), int(), operadores y robot juntos",
+  "concepto": "input(), int(), operadores y Nix juntos",
   "concepto_evaluado": "integracion_datos_robot",
-  "narrativa": "Robot1 vuelve al río: el puente del pueblo está roto y la terminal del puente le dirá cuánto mide cada tramo.",
+  "narrativa": "Nix vuelve al río: el puente del pueblo está roto y la terminal del puente le dirá cuánto mide cada tramo.",
   "escenario": {
     "tipo": "laboratorio",
     "ancho": 6,
@@ -57,7 +57,7 @@
           "operador": "*"
         }
       },
-      "retroalimentacion": "Variables y operadores también funcionan con Robot1 en pantalla.",
+      "retroalimentacion": "Variables y operadores también funcionan con Nix en pantalla.",
       "pistas": [
         "Tres variables: tiempo, velocidad y distancia."
       ],
@@ -111,9 +111,9 @@
       "id": "15.3",
       "tipo": "RESOLVER",
       "titulo": "El puente",
-      "enunciado": "El sensor dice cuántas casillas mide el puente (escribe 3), pero Robot1 necesita 2 casillas más para bajar de él. Guarda en pasos el valor del sensor (convertido con int()) más 2, muestra pasos y haz que Robot1 avance pasos casillas para llegar a (5,0).",
+      "enunciado": "El sensor dice cuántas casillas mide el puente (escribe 3), pero Nix necesita 2 casillas más para bajar de él. Guarda en pasos el valor del sensor (convertido con int()) más 2, muestra pasos y haz que Nix avance pasos casillas para llegar a (5,0).",
       "codigoInicial": "",
-      "solucionReferencia": "pasos = int(input()) + 2\nprint(pasos)\nrobot1.avanzar(pasos)",
+      "solucionReferencia": "pasos = int(input()) + 2\nprint(pasos)\nnix.avanzar(pasos)",
       "instruccionesPermitidas": [
         "asignacion",
         "print",
@@ -146,14 +146,14 @@
         "outputEsperado": "5",
         "variableRequerida": "pasos"
       },
-      "retroalimentacion": "¡Puente cruzado! Un dato que llegó de fuera controló a Robot1 a través de una variable.",
+      "retroalimentacion": "¡Puente cruzado! Un dato que llegó de fuera controló a Nix a través de una variable.",
       "pistas": [
         "pasos = int(input()) + 2",
-        "robot1.avanzar(pasos)"
+        "nix.avanzar(pasos)"
       ],
-      "mensajeNoLogrado": "Robot1 debe llegar a (5,0) avanzando pasos (el valor del sensor más 2), y debes mostrar pasos.",
+      "mensajeNoLogrado": "Nix debe llegar a (5,0) avanzando pasos (el valor del sensor más 2), y debes mostrar pasos.",
       "solucionesIncorrectas": [
-        "robot1.avanzar(5)\nprint(5)"
+        "nix.avanzar(5)\nprint(5)"
       ],
       "max_lineas_recomendadas": 3
     }

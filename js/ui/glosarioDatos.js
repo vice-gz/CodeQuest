@@ -6,30 +6,30 @@
 //   titulo · definicion (1-2 líneas) · analogia · ejemplo (código CQL) · visual (opcional)
 
 export const CONCEPTOS = [
-  // ------------------------------------------------------------ Mundo 1 · Fundamentos y Datos (robot)
+  // ------------------------------------------------------------ Mundo 1 · Fundamentos y Datos (Nix)
   {
     id: "instruccion", mundo: 1, titulo: "Instrucción",
     definicion: "Una instrucción es una orden que la computadora entiende y ejecuta. Un programa es una lista de instrucciones, una por línea.",
-    analogia: "Es como pedirle algo a un robot de cocina: «corta», «mezcla», «hornea». Cada orden se cumple en su momento y en el orden en que la escribes.",
-    ejemplo: 'robot1.avanzar(3)\nrobot1.girar("norte")',
+    analogia: "Es como darle pasos precisos a un asistente de cocina: «corta», «mezcla», «hornea». Cada orden se cumple en su momento y en el orden en que la escribes.",
+    ejemplo: 'nix.avanzar(3)\nnix.girar("norte")',
   },
   {
     id: "algoritmo", mundo: 1, titulo: "Algoritmo y programa", visual: "algoritmo",
     definicion: "Un algoritmo es una lista de pasos, en orden, que resuelve un problema. Un programa es un algoritmo escrito en un lenguaje que la computadora entiende.",
     analogia: "Una receta de cocina: si cambias el orden de los pasos, el platillo sale distinto (o no sale).",
-    ejemplo: "robot1.avanzar(2)\nrobot1.recoger()\nrobot1.retroceder(2)",
+    ejemplo: "nix.avanzar(2)\nnix.recoger()\nnix.retroceder(2)",
   },
   {
     id: "diagrama_flujo", mundo: 1, titulo: "Diagrama de flujo",
     definicion: "Un diagrama de flujo dibuja un algoritmo con cajas unidas por flechas: un óvalo para Inicio y Fin, y un rectángulo para cada paso. Se lee de arriba hacia abajo.",
-    analogia: "Es el mapa de una receta: cada caja es un paso y las flechas dicen cuál sigue. Si las cajas están en otro orden, el robot choca.",
-    ejemplo: 'robot1.avanzar(3)\nrobot1.hablar("Listo")',
+    analogia: "Es el mapa de una receta: cada caja es un paso y las flechas dicen cuál sigue. Si las cajas están en otro orden, Nix choca.",
+    ejemplo: 'nix.avanzar(3)\nnix.hablar("Listo")',
   },
   {
     id: "metodo", mundo: 1, titulo: "Método y parámetro",
-    definicion: "Un método es una acción que sabe hacer un objeto, como robot1.avanzar(). Lo que va entre paréntesis (el parámetro) dice cuánto o cómo hacerla.",
+    definicion: "Un método es una acción que sabe hacer un objeto, como nix.avanzar(). Lo que va entre paréntesis (el parámetro) dice cuánto o cómo hacerla.",
     analogia: "Es un control remoto: el botón es el método y el número que escribes dice cuántas veces lo aprietas.",
-    ejemplo: 'robot1.avanzar(4)\nrobot1.hablar("Hola")',
+    ejemplo: 'nix.avanzar(4)\nnix.hablar("Hola")',
   },
   {
     id: "print", mundo: 1, titulo: "print() — mostrar un resultado",
@@ -47,7 +47,7 @@ export const CONCEPTOS = [
     id: "error", mundo: 1, titulo: "Error y mensajes de error",
     definicion: "Un error avisa que algo del código no se puede ejecutar. El mensaje dice qué pasó y casi siempre sugiere cómo arreglarlo; el código (como SEM_001) sirve para buscarlo.",
     analogia: "Es el GPS diciendo «giro no permitido»: no te regaña, te avisa para que tomes otro camino.",
-    ejemplo: "robot1.avanzar(3      # falta cerrar el paréntesis",
+    ejemplo: "nix.avanzar(3      # falta cerrar el paréntesis",
   },
 
   // ------------------------------------------------------------ Mundo 1 · Fundamentos y Datos (datos; antes Mundo 2)
@@ -79,7 +79,7 @@ export const CONCEPTOS = [
     id: "concatenacion", mundo: 1, titulo: "Concatenar textos",
     definicion: "Sumar dos textos los une en uno solo (se llama concatenar). Solo funciona entre textos: mezclar un texto con un número da un TypeError; para unirlos, convierte el número con str().",
     analogia: "Es pegar dos tiras de papel con cinta para formar una tira más larga.",
-    ejemplo: 'a = "Rob"\nb = "ot1"\nprint(a + b)   # Robot1\nprint("Total: " + str(5))\n# "5" + 3 daría un error',
+    ejemplo: 'a = "Hola, "\nb = "Nix"\nprint(a + b)   # Hola, Nix\nprint("Total: " + str(5))\n# "5" + 3 daría un error',
   },
   {
     id: "identificador", mundo: 1, titulo: "Identificador (nombre de variable)",
@@ -228,7 +228,7 @@ export const CONCEPTOS = [
     id: "parametro", mundo: 4, titulo: "Parámetro y argumento",
     definicion: "Un parámetro es un hueco con nombre en el def: recibe un valor distinto en cada llamada. El valor que pones al llamar la función se llama argumento.",
     analogia: "Es la ranura de entrada de la máquina: por la misma ranura puedes meter piezas distintas, y la máquina trabaja con la que le des.",
-    ejemplo: "def avanzar_n(n):\n    robot1.avanzar(n)\navanzar_n(2)\navanzar_n(4)",
+    ejemplo: "def avanzar_n(n):\n    nix.avanzar(n)\navanzar_n(2)\navanzar_n(4)",
   },
   {
     id: "retorno", mundo: 4, titulo: "return y valor de retorno",

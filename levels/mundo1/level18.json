@@ -5,7 +5,7 @@
   "ordinal": 19,
   "concepto": "combinar operadores y round(x, 2)",
   "concepto_evaluado": "integracion_operadores",
-  "narrativa": "Los amigos de Robot1 se van de paseo a la playa y quieren dividir la gasolina en partes iguales, al centavo.",
+  "narrativa": "Los amigos de Nix se van de paseo a la playa y quieren dividir la gasolina en partes iguales, al centavo.",
   "escenario": {
     "tipo": "viaje",
     "variables": {
@@ -211,7 +211,7 @@
             "variables": {
               "distancia": 100,
               "rendimiento": 8,
-              "precio": 25.0,
+              "precio": 25,
               "pasajeros": 3
             }
           },

@@ -7,7 +7,7 @@ export const MUNDOS_INFO = [
     id: 1,
     nombre: "Fundamentos y Datos",
     lugar: "Laboratorio y pueblo",
-    resumen: "Robot1 despierta, aprende sus primeras instrucciones y sale al pueblo a resolver problemas reales con datos: una alcancía, un semáforo, una receta, un pozo…",
+    resumen: "Nix despierta en el laboratorio, aprende sus primeras instrucciones y sale al pueblo a resolver problemas reales con datos: una alcancía, un semáforo, una receta, un pozo…",
     aprenderas: ["Instrucciones, print() y errores", "Variables, reasignación (+=) e input()", "Operadores, // y %, int() y round()", "Primeras decisiones (if, and, or) y el ciclo while"],
   },
   {

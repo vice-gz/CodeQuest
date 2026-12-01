@@ -1,7 +1,7 @@
 /* ============================================================
    CodeQuest — Página de inicio (landing)
-   Estética Cyber-Arcade con hero ilustrado, tarjetas de cristal
-   y miniaturas ilustradas de los 6 mundos.
+   Estética Cyber-Mágico con hero ilustrado de Nix, tarjetas de
+   cristal y miniaturas ilustradas de los 5 mundos.
    ============================================================ */
 
 html {
@@ -278,8 +278,8 @@ html {
 .tarjeta {
   padding: 26px 24px;
   border-radius: 18px;
-  background: linear-gradient(165deg, rgba(24, 34, 70, 0.85) 0%, rgba(15, 21, 46, 0.92) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(165deg, rgba(30, 24, 54, 0.9) 0%, rgba(18, 14, 36, 0.95) 100%);
+  border: 1.5px solid var(--borde-suave);
   box-shadow: var(--sombra-panel);
   transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
 }
@@ -329,8 +329,8 @@ html {
   position: relative;
   padding: 28px 24px 24px;
   border-radius: 18px;
-  background: linear-gradient(165deg, rgba(24, 34, 70, 0.85) 0%, rgba(15, 21, 46, 0.92) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(165deg, rgba(30, 24, 54, 0.9) 0%, rgba(18, 14, 36, 0.95) 100%);
+  border: 1.5px solid var(--borde-suave);
   box-shadow: var(--sombra-panel);
   transition: transform 0.2s ease, border-color 0.2s ease;
 }
@@ -381,7 +381,7 @@ html {
   overflow: hidden;
   border-radius: 20px;
   border: 1.5px solid var(--borde-suave);
-  background: linear-gradient(165deg, rgba(22, 31, 64, 0.9) 0%, rgba(13, 18, 38, 0.96) 100%);
+  background: linear-gradient(165deg, rgba(30, 24, 54, 0.92) 0%, rgba(18, 14, 36, 0.97) 100%);
   box-shadow: var(--sombra-panel);
   transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
 }
@@ -479,8 +479,8 @@ html {
 .proyecto-datos {
   padding: 28px;
   border-radius: 18px;
-  background: linear-gradient(165deg, rgba(24, 34, 70, 0.85) 0%, rgba(15, 21, 46, 0.92) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background: linear-gradient(165deg, rgba(30, 24, 54, 0.9) 0%, rgba(18, 14, 36, 0.95) 100%);
+  border: 1.5px solid var(--borde-suave);
   box-shadow: var(--sombra-panel);
 }
 
@@ -520,10 +520,10 @@ html {
   padding: 48px 28px;
   border-radius: 24px;
   background:
-    radial-gradient(circle at 50% 0%, rgba(0, 245, 212, 0.18), transparent 65%),
-    linear-gradient(165deg, rgba(24, 34, 70, 0.9) 0%, rgba(12, 18, 40, 0.95) 100%);
-  border: 1.5px solid rgba(0, 245, 212, 0.35);
-  box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.7), 0 0 40px -12px rgba(0, 245, 212, 0.25);
+    radial-gradient(circle at 50% 0%, rgba(0, 229, 255, 0.16), transparent 65%),
+    linear-gradient(165deg, rgba(42, 33, 72, 0.9) 0%, rgba(18, 14, 36, 0.96) 100%);
+  border: 1.5px solid rgba(0, 229, 255, 0.35);
+  box-shadow: 0 24px 60px -16px rgba(0, 0, 0, 0.7), 0 0 40px -12px rgba(0, 229, 255, 0.25);
 }
 
 .cta-sub {

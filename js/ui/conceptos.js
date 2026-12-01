@@ -81,9 +81,9 @@ export { GLOSARIO, CONCEPTOS, conceptosHasta, conceptosDelMundo, buscarConceptos
 export const BIENVENIDAS = {
   1: {
     titulo: "¡Bienvenido al Mundo 1: Fundamentos y Datos!",
-    texto: "Robot1 acaba de despertar en un laboratorio y solo entiende instrucciones simples. Después saldrá al pueblo, donde cada problema se resuelve con datos: guardarlos en variables, pedirlos con input() y calcular con ellos.",
+    texto: "Nix acaba de despertar en el laboratorio y solo entiende instrucciones simples. Después saldrá al pueblo, donde cada problema se resuelve con datos: guardarlos en variables, pedirlos con input() y calcular con ellos.",
     puntos: ["Cada instrucción va en su propia línea y el orden importa.", "Una variable es una caja con nombre: = guarda un valor y ahorro += 100 lo actualiza.", "El contador «Líneas: X / Límite» te avisa si tu solución se puede escribir más corta.", "Si algo falla, el mensaje de error te dirá cómo corregirlo."],
-    ejemplo: "robot1.avanzar(3)\nahorro = 0\nahorro += 100\nprint(ahorro)",
+    ejemplo: "nix.avanzar(3)\nahorro = 0\nahorro += 100\nprint(ahorro)",
     visual: "algoritmo",
   },
   2: {

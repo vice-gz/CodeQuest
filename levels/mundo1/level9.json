@@ -2,20 +2,20 @@
   "id": 9,
   "mundo": 1,
   "nombre": "La salida",
-  "concepto": "robot, obstáculos y salida",
+  "concepto": "Nix, obstáculos y salida",
   "concepto_evaluado": "secuencia_y_obstaculos",
-  "narrativa": "Robot1 encontró la puerta, pero el pasillo se volvió un laberinto.",
+  "narrativa": "Nix encontró la puerta, pero el pasillo se volvió un laberinto.",
   "ensena": [
-    "robot1.recoger()"
+    "nix.recoger()"
   ],
   "fases": [
     {
       "id": "9.1",
       "tipo": "RESOLVER",
       "titulo": "Recupera la tarjeta",
-      "enunciado": "Instrucción nueva: robot1.recoger() levanta el objeto de la casilla donde está Robot1. La tarjeta morada está en (2,0): ve hasta ella y recógela.",
+      "enunciado": "Instrucción nueva: nix.recoger() levanta el objeto de la casilla donde está Nix. La tarjeta morada está en (2,0): ve hasta ella y recógela.",
       "codigoInicial": "",
-      "solucionReferencia": "robot1.avanzar(2)\nrobot1.recoger()",
+      "solucionReferencia": "nix.avanzar(2)\nnix.recoger()",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar",
@@ -31,7 +31,7 @@
       "retroalimentacion": "Tarjeta asegurada. Primero llegar, después recoger: el orden importa.",
       "pistas": [
         "Avanza hasta la casilla morada.",
-        "Después, en otra línea, robot1.recoger()."
+        "Después, en otra línea, nix.recoger()."
       ],
       "escenario": {
         "objetos": [
@@ -55,8 +55,8 @@
       "id": "9.2",
       "tipo": "PREDECIR",
       "titulo": "Lee el laberinto",
-      "enunciado": "Robot1 está en (0,0) mirando al este y hay un muro justo en (1,0). ¿Qué instrucción debe ir PRIMERO?",
-      "codigoInicial": "# muro en (1,0)\n# Robot1 en (0,0) mirando al este",
+      "enunciado": "Nix está en (0,0) mirando al este y hay un muro justo en (1,0). ¿Qué instrucción debe ir PRIMERO?",
+      "codigoInicial": "# muro en (1,0)\n# Nix en (0,0) mirando al este",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar",
@@ -65,15 +65,15 @@
       "opciones": [
         {
           "id": "a",
-          "texto": "robot1.avanzar(1), porque la meta está a la derecha"
+          "texto": "nix.avanzar(1), porque la meta está a la derecha"
         },
         {
           "id": "b",
-          "texto": "robot1.girar(\"sur\"), porque el este está bloqueado"
+          "texto": "nix.girar(\"sur\"), porque el este está bloqueado"
         },
         {
           "id": "c",
-          "texto": "robot1.recoger(), para quitar el muro"
+          "texto": "nix.recoger(), para quitar el muro"
         }
       ],
       "respuestaCorrecta": "b",
@@ -91,7 +91,7 @@
       "titulo": "Escapa del laberinto",
       "enunciado": "La salida está en (5,3). Encuentra una ruta entre los muros y anuncia tu escape con print(\"Libre\").",
       "codigoInicial": "",
-      "solucionReferencia": "robot1.girar(\"sur\")\nrobot1.avanzar(3)\nrobot1.girar(\"este\")\nrobot1.avanzar(5)\nprint(\"Libre\")",
+      "solucionReferencia": "nix.girar(\"sur\")\nnix.avanzar(3)\nnix.girar(\"este\")\nnix.avanzar(5)\nprint(\"Libre\")",
       "instruccionesPermitidas": [
         "print"
       ],
@@ -110,12 +110,12 @@
         ],
         "outputEsperado": "Libre"
       },
-      "retroalimentacion": "¡Robot1 escapó! Secuencia, giros, obstáculos y salida en un solo programa.",
+      "retroalimentacion": "¡Nix escapó! Secuencia, giros, obstáculos y salida en un solo programa.",
       "pistas": [
         "La columna 0 y la fila 3 están libres de muros.",
         "No olvides el print(\"Libre\")."
       ],
-      "mensajeNoLogrado": "Robot1 debe terminar en (5,3) y mostrar \"Libre\" con print().",
+      "mensajeNoLogrado": "Nix debe terminar en (5,3) y mostrar \"Libre\" con print().",
       "escenario": {
         "robotPosicion": [
           0,
@@ -153,7 +153,7 @@
         ]
       },
       "solucionesIncorrectas": [
-        "robot1.girar(\"sur\")\nrobot1.avanzar(3)\nrobot1.girar(\"este\")\nrobot1.avanzar(5)"
+        "nix.girar(\"sur\")\nnix.avanzar(3)\nnix.girar(\"este\")\nnix.avanzar(5)"
       ],
       "max_lineas_recomendadas": 5
     }

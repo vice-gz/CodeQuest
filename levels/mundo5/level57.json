@@ -4,7 +4,7 @@
   "nombre": "El validador de contraseñas",
   "concepto": "proyecto: variables, if y and",
   "concepto_evaluado": "proyecto_contrasenas",
-  "narrativa": "Robot1 llega al Laboratorio de creación: un taller con planos holográficos donde ya no hay lecciones, solo proyectos. Aquí se junta todo lo aprendido.",
+  "narrativa": "Nix llega al Laboratorio de creación: un taller con planos holográficos donde ya no hay lecciones, solo proyectos. Aquí se junta todo lo aprendido.",
   "escenario": {
     "tipo": "puerta"
   },

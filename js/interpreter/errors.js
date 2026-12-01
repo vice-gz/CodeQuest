@@ -46,7 +46,7 @@ export const Errores = {
   esperabaIgual: (linea) =>
     new CQLError("SYN_003", "Se esperaba = después de nombre", {
       educativo: "Para crear una variable necesitas asignarle un valor con =.",
-      sugerencia: 'Escribe algo como: nombre = "Robot1"',
+      sugerencia: 'Escribe algo como: nombre = "Nix"',
       linea,
     }),
   decimalConComa: (linea) =>
@@ -58,7 +58,7 @@ export const Errores = {
   instruccionIncompleta: (linea) =>
     new CQLError("SYN_004", `Instrucción incompleta en la línea ${linea}`, {
       educativo: "La instrucción se quedó a medias.",
-      sugerencia: "Revisa que la línea tenga todas sus partes, por ejemplo robot1.avanzar(3).",
+      sugerencia: "Revisa que la línea tenga todas sus partes, por ejemplo nix.avanzar(3).",
       linea,
     }),
   esperabaValor: (linea) =>
@@ -75,9 +75,9 @@ export const Errores = {
       sugerencia: `Ejemplo: ${nombre} = 3`,
       linea,
     }),
-  metodoNoExiste: (nombre, linea, objeto = "robot1") =>
+  metodoNoExiste: (nombre, linea, objeto = "nix") =>
     new CQLError("SEM_002", `El método ${objeto}.${nombre} no existe`, {
-      educativo: `${objeto === "robot1" ? "Robot1" : "El objeto " + objeto} solo entiende los métodos definidos en su manual de instrucciones.`,
+      educativo: `${objeto === "nix" || objeto === "robot1" ? "Nix" : "El objeto " + objeto} solo entiende los métodos definidos en su manual de instrucciones.`,
       sugerencia: "Revisa cómo se llama el método que quieres usar.",
       linea,
     }),
@@ -91,12 +91,12 @@ export const Errores = {
       linea,
     }),
   avanzarNecesitaNumero: (linea) =>
-    new CQLError("SEM_004", "robot1.avanzar() necesita un número", {
-      educativo: "Robot1 solo puede avanzar una cantidad numérica de casillas.",
-      sugerencia: "Ejemplo: robot1.avanzar(3) o robot1.avanzar(pasos).",
+    new CQLError("SEM_004", "nix.avanzar() necesita un número", {
+      educativo: "Nix solo puede avanzar una cantidad numérica de casillas.",
+      sugerencia: "Ejemplo: nix.avanzar(3) o nix.avanzar(pasos).",
       linea,
     }),
-  accionNecesitaNumero: (metodo, linea, objeto = "robot1") =>
+  accionNecesitaNumero: (metodo, linea, objeto = "nix") =>
     new CQLError("SEM_004", `${metodo === "-" ? "El signo - necesita" : `${objeto}.${metodo}() necesita`} un número`, {
       educativo:
         metodo === "-"
@@ -107,14 +107,14 @@ export const Errores = {
     }),
   direccionInvalida: (valor, linea) =>
     new CQLError("SEM_008", `"${valor}" no es una dirección válida`, {
-      educativo: "robot1.girar() solo entiende norte, sur, este, oeste (o arriba, abajo, izquierda, derecha).",
-      sugerencia: 'Ejemplo: robot1.girar("norte")',
+      educativo: 'nix.girar() solo entiende "norte", "sur", "este" u "oeste" (o sus equivalentes).',
+      sugerencia: 'Prueba con nix.girar("norte").',
       linea,
     }),
   noRetornaValor: (nombre, linea) =>
     new CQLError("SEM_009", `${nombre} no devuelve ningún valor`, {
       educativo: "Solo algunas instrucciones producen un valor que puedas guardar o mostrar.",
-      sugerencia: "Usa input(), robot1.mirar(), robot1.posicion() o robot1.energia() cuando necesites un valor.",
+      sugerencia: "Usa input(), nix.mirar(), nix.posicion() o nix.energia() cuando necesites un valor.",
       linea,
     }),
   entradaNoDisponible: (linea) =>
@@ -156,19 +156,19 @@ export const Errores = {
 
   // Ejecución
   saleDelLaboratorio: () =>
-    new CQLError("RUN_001", "Robot1 intentó salir del laboratorio", {
+    new CQLError("RUN_001", "Nix intentó salir del laboratorio", {
       educativo: "El laboratorio tiene un tamaño limitado.",
-      sugerencia: "Revisa cuántas casillas le estás pidiendo a Robot1 que avance.",
+      sugerencia: "Revisa cuántas casillas le estás pidiendo a Nix que avance.",
     }),
   noLlegoAlObjetivo: () =>
-    new CQLError("RUN_002", "Robot1 no llegó al objetivo", {
+    new CQLError("RUN_002", "Nix no llegó al objetivo", {
       educativo: "Parece que necesita avanzar una casilla más.",
       sugerencia: "Revisa cuántos pasos le estás indicando.",
     }),
   choqueConObstaculo: () =>
-    new CQLError("RUN_003", "Robot1 chocó con un obstáculo", {
-      educativo: "Hay algo en el camino de Robot1.",
-      sugerencia: "Busca una ruta alterna (disponible a partir del Avance 2).",
+    new CQLError("RUN_003", "Nix chocó con un obstáculo", {
+      educativo: "Hay algo en el camino de Nix.",
+      sugerencia: "Busca una ruta alterna usando girar() y avanzar().",
     }),
   sinValoresDeEntrada: (linea) =>
     new CQLError("RUN_004", "No hay más valores de entrada disponibles", {
@@ -177,14 +177,6 @@ export const Errores = {
       linea,
     }),
 };
-
-// Errores semánticos adicionales del rediseño del robot (Mundos 1 y 2).
-Errores.direccionInvalida = (valor, linea) =>
-  new CQLError("SEM_008", `"${valor}" no es una dirección válida`, {
-    educativo: 'robot1.girar() solo entiende "norte", "sur", "este" u "oeste" (o sus equivalentes).',
-    sugerencia: 'Prueba con robot1.girar("norte").',
-    linea,
-  });
 
 // ---------------------------------------------------------------------------
 // Avance 3: condicionales, ciclos y bloques con sangría (Mundos 3 y 4).
@@ -251,7 +243,7 @@ Errores.objetoNoExiste = (nombre, esperado, linea) =>
   new CQLError("SEM_010", `El objeto ${nombre} no existe aquí`, {
     educativo: esperado
       ? `En este mundo el único objeto que puedes usar es ${esperado}.`
-      : "En este mundo no hay objetos con métodos: solo usas variables, print() y entrada().",
+      : "En este mundo no hay objetos con métodos: solo usas variables, print() e input().",
     sugerencia: esperado ? `Ejemplo: ${esperado}.metodo(...)` : "Escribe el nombre de una variable o una instrucción permitida.",
     linea,
   });

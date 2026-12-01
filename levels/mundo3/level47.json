@@ -5,7 +5,7 @@
   "concepto": "integración del Mundo 3",
   "concepto_evaluado": "jefe_mundo_3",
   "narrativa": "El complejo entero está en llamas y el elevador tiene la batería casi agotada. Cada piso cuenta.",
-  "narrativaSiguienteMundo": "¡Evacuación completada! Robot1 descubre una puerta con luces parpadeantes: es la entrada a una fábrica de robots gigante. Allí lo espera el Mundo 4: Modularidad.",
+  "narrativaSiguienteMundo": "¡Evacuación completada! Nix descubre una puerta con luces parpadeantes: es la entrada a una fábrica de robots gigante. Allí lo espera el Mundo 4: Modularidad.",
   "escenario": {
     "tipo": "elevador",
     "pisos": 5,

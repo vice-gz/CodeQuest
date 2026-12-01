@@ -30,7 +30,7 @@
   --teal: var(--acento-cian);
   --teal-oscuro: #0099B8;
   --ambar: #ffc83d;
-  --exito: #00E5FF;
+  --exito: #22f57a;
   --error: #ff5470;
   --morado: var(--acento-morado);
   --rosa: #ff4ecd;
@@ -235,16 +235,18 @@ button {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 6px;
+  gap: 7px;
   border-radius: 12px;
   border: 1.5px solid transparent;
-  padding: 12px 22px;
+  padding: 11px 22px;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.94rem;
+  line-height: 1.2;
   letter-spacing: 0.01em;
+  text-decoration: none;
   cursor: pointer;
   box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45), 0 8px 20px -6px rgba(0, 0, 0, 0.45);
-  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, filter 0.15s ease, background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
 }
 
 .boton:hover:not(:disabled) {
@@ -253,14 +255,15 @@ button {
 }
 
 .boton:active:not(:disabled) {
-  transform: translateY(3px);
+  transform: translateY(2px);
   box-shadow: 0 1px 0 rgba(0, 0, 0, 0.45);
 }
 
 .boton:disabled {
-  opacity: 0.48;
+  opacity: 0.5;
   cursor: not-allowed;
   transform: none;
+  box-shadow: none;
 }
 
 .boton:focus-visible {
@@ -269,38 +272,40 @@ button {
 }
 
 .boton-primario {
-  background: linear-gradient(135deg, var(--acento-morado) 0%, var(--acento-cian) 100%);
-  color: #06040D;
+  background: linear-gradient(135deg, #00E5FF 0%, #38F9C4 100%);
+  color: #051118;
+  border-color: rgba(255, 255, 255, 0.22);
   box-shadow:
-    0 4px 0 var(--borde-sombra),
-    0 8px 24px -6px rgba(168, 85, 247, 0.55);
+    0 4px 0 #007B99,
+    0 8px 24px -6px rgba(0, 229, 255, 0.55);
 }
 
 .boton-primario:hover:not(:disabled) {
-  filter: brightness(1.08);
+  filter: brightness(1.07);
   box-shadow:
-    0 6px 0 var(--borde-sombra),
-    0 12px 30px -4px rgba(0, 229, 255, 0.65);
+    0 6px 0 #007B99,
+    0 12px 30px -4px rgba(0, 229, 255, 0.7);
 }
 
 .boton-primario:active:not(:disabled) {
-  box-shadow: 0 1px 0 var(--borde-sombra);
+  box-shadow: 0 1px 0 #007B99;
 }
 
 .boton-secundario {
-  background: var(--barra-titulo);
+  background: linear-gradient(180deg, #322756 0%, var(--barra-titulo) 100%);
   border-color: var(--borde-panel);
   color: var(--texto-principal);
 }
 
 .boton-secundario:hover:not(:disabled) {
   border-color: var(--acento-cian);
-  background: #35295B;
+  background: #3A2D66;
+  color: #ffffff;
 }
 
 .boton-pista {
   background: linear-gradient(180deg, rgba(255, 200, 61, 0.16), rgba(255, 200, 61, 0.08));
-  border-color: rgba(255, 200, 61, 0.45);
+  border-color: rgba(255, 200, 61, 0.48);
   color: var(--ambar);
 }
 
@@ -315,13 +320,32 @@ button {
   padding: 7px 13px;
   font-size: 0.82rem;
   border-radius: 9px;
+  background: linear-gradient(180deg, #2D2350 0%, var(--fondo-panel) 100%);
+  border-color: var(--borde-panel);
+  color: var(--texto-principal);
   box-shadow: 0 2px 0 var(--borde-sombra);
+}
+
+.boton-chico.boton-primario {
+  background: linear-gradient(135deg, #00E5FF 0%, #38F9C4 100%);
+  border-color: rgba(255, 255, 255, 0.22);
+  color: #051118;
+  box-shadow: 0 3px 0 #007B99;
 }
 
 .boton-chico:hover:not(:disabled),
 .boton-barra:hover:not(:disabled) {
   transform: translateY(-1px);
+  border-color: var(--mundo-acento, var(--acento-cian));
+  background: #35295D;
+  color: #ffffff;
   box-shadow: 0 3px 0 var(--borde-sombra);
+}
+
+.boton-chico.boton-primario:hover:not(:disabled) {
+  background: linear-gradient(135deg, #00E5FF 0%, #38F9C4 100%);
+  color: #051118;
+  box-shadow: 0 4px 0 #007B99, 0 0 16px -4px rgba(0, 229, 255, 0.55);
 }
 
 /* ---------- Layout principal: 2 columnas + barra inferior ---------- */

@@ -28,7 +28,7 @@
       "tipo": "EXPLORAR",
       "titulo": "La caja de materiales",
       "enunciado": "Concepto nuevo: un PARÁMETRO es una ranura de entrada de la máquina. Cada llamada lleva una caja de materiales con los valores (los argumentos). Mira cómo n recibe 2 y luego 4.",
-      "codigoInicial": "def avanzar_n(n):\n    robot1.avanzar(n)\navanzar_n(2)\navanzar_n(4)",
+      "codigoInicial": "def avanzar_n(n):\n    nix.avanzar(n)\navanzar_n(2)\navanzar_n(4)",
       "instruccionesPermitidas": [
         "print",
         "asignacion",

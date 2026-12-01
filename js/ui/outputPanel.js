@@ -38,7 +38,7 @@ export class OutputPanel {
     this.desplazarAlFinal();
   }
 
-  mostrarVacio(mensaje = "Aquí verás lo que muestre print() y lo que diga Robot1.") {
+  mostrarVacio(mensaje = "Aquí verás lo que muestre print() y lo que diga Nix.") {
     this.limpiar();
     const vacio = document.createElement("p");
     vacio.className = "panel-vacio";

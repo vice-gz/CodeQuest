@@ -5,7 +5,7 @@
   "ordinal": 14,
   "concepto": "integración de los Bloques A a C",
   "concepto_evaluado": "jefe_intermedio_mundo_1",
-  "narrativa": "Antes del último tramo del pueblo, Robot1 debe atravesar el viejo almacén: un laberinto a oscuras. Aquí nadie te dará pasos: tendrás que calcularlos tú.",
+  "narrativa": "Antes del último tramo del pueblo, Nix debe atravesar el viejo almacén: un laberinto a oscuras. Aquí nadie te dará pasos: tendrás que calcularlos tú.",
   "escenario": {
     "tipo": "laboratorio",
     "ancho": 8,
@@ -117,9 +117,9 @@
       "id": "44.1",
       "tipo": "RESOLVER",
       "titulo": "Laberinto ciego",
-      "enunciado": "El laberinto está a oscuras y esta vez nadie te dirá cuántos pasos dar. Mira el mapa, cuenta las casillas libres y programa a Robot1 para llegar a la meta, en la casilla (7,5), sin chocar con ningún muro.",
+      "enunciado": "El laberinto está a oscuras y esta vez nadie te dirá cuántos pasos dar. Mira el mapa, cuenta las casillas libres y programa a Nix para llegar a la meta, en la casilla (7,5), sin chocar con ningún muro.",
       "codigoInicial": "",
-      "solucionReferencia": "robot1.avanzar(5)\nrobot1.girar(\"sur\")\nrobot1.avanzar(2)\nrobot1.girar(\"oeste\")\nrobot1.avanzar(5)\nrobot1.girar(\"sur\")\nrobot1.avanzar(2)\nrobot1.girar(\"este\")\nrobot1.avanzar(7)\nrobot1.girar(\"sur\")\nrobot1.avanzar(1)",
+      "solucionReferencia": "nix.avanzar(5)\nnix.girar(\"sur\")\nnix.avanzar(2)\nnix.girar(\"oeste\")\nnix.avanzar(5)\nnix.girar(\"sur\")\nnix.avanzar(2)\nnix.girar(\"este\")\nnix.avanzar(7)\nnix.girar(\"sur\")\nnix.avanzar(1)",
       "instruccionesPermitidas": [
         "print"
       ],
@@ -142,10 +142,10 @@
         ]
       },
       "retroalimentacion": "¡Jefe derrotado! Calculaste cada tramo del laberinto sin ayuda.",
-      "mensajeNoLogrado": "Robot1 debe llegar a la meta (7,5) sin chocar con los muros.",
+      "mensajeNoLogrado": "Nix debe llegar a la meta (7,5) sin chocar con los muros.",
       "solucionesIncorrectas": [
-        "robot1.avanzar(7)\nrobot1.girar(\"sur\")\nrobot1.avanzar(5)",
-        "robot1.avanzar(5)\nrobot1.girar(\"sur\")\nrobot1.avanzar(5)"
+        "nix.avanzar(7)\nnix.girar(\"sur\")\nnix.avanzar(5)",
+        "nix.avanzar(5)\nnix.girar(\"sur\")\nnix.avanzar(5)"
       ],
       "max_lineas_recomendadas": 11,
       "sinPistas": true

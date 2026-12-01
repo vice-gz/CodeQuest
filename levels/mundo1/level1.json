@@ -5,14 +5,14 @@
   "ordinal": 1,
   "concepto": "programa, instrucción, ejecución, salida",
   "concepto_evaluado": "instrucciones",
-  "narrativa": "Robot1 está apagado en una instalación desconocida. El jugador ejecuta su primer programa.",
+  "narrativa": "Nix está dormido en un laboratorio cósmico desconocido. El jugador ejecuta su primer programa.",
   "fases": [
     {
       "id": "1.1",
       "tipo": "EXPLORAR",
-      "titulo": "Enciende a Robot1",
+      "titulo": "Despierta a Nix",
       "enunciado": "Ejecuta el código y observa qué aparece en el panel de Salida.",
-      "codigoInicial": "print(\"Robot1 despierta\")",
+      "codigoInicial": "print(\"Nix despierta\")",
       "instruccionesPermitidas": [
         "print"
       ],
@@ -30,7 +30,7 @@
       "tipo": "PREDECIR",
       "titulo": "¿Qué instrucción lo hizo?",
       "enunciado": "Acabas de ver que apareció un mensaje en el panel de Salida. ¿Qué instrucción del programa lo mostró?",
-      "codigoInicial": "print(\"Robot1 despierta\")",
+      "codigoInicial": "print(\"Nix despierta\")",
       "instruccionesPermitidas": [
         "print"
       ],
@@ -42,18 +42,18 @@
         },
         {
           "id": "b",
-          "texto": "robot1.avanzar()"
+          "texto": "nix.avanzar()"
         },
         {
           "id": "c",
-          "texto": "robot1.girar()"
+          "texto": "nix.girar()"
         }
       ],
       "respuestaCorrecta": "a",
       "validacion": {
         "tipo": "ejecutado"
       },
-      "retroalimentacion": "Correcto: print() muestra un mensaje en el panel de Salida. No mueve a Robot1: para eso están avanzar() y girar().",
+      "retroalimentacion": "Correcto: print() muestra un mensaje en el panel de Salida. No mueve a Nix: para eso están avanzar() y girar().",
       "pistas": [
         "Piensa en dónde apareció el texto: en el panel de Salida."
       ]
@@ -62,7 +62,7 @@
       "id": "1.2",
       "tipo": "MODIFICAR",
       "titulo": "Cambia el mensaje",
-      "enunciado": "Cambia el texto para que Robot1 diga \"Robot1 está listo\".",
+      "enunciado": "Cambia el texto para que Nix diga \"Nix está listo\".",
       "codigoInicial": "print(\"cambia este texto\")",
       "instruccionesPermitidas": [
         "print"
@@ -70,13 +70,13 @@
       "metodosPermitidos": [],
       "validacion": {
         "tipo": "output",
-        "valorEsperado": "Robot1 está listo"
+        "valorEsperado": "Nix está listo"
       },
       "retroalimentacion": "Exacto: el texto entre comillas es lo que print() muestra.",
       "pistas": [
         "Solo cambia lo que está entre comillas, no el resto de la línea."
       ],
-      "solucionReferencia": "print(\"Robot1 está listo\")",
+      "solucionReferencia": "print(\"Nix está listo\")",
       "max_lineas_recomendadas": 1
     },
     {

@@ -6,46 +6,68 @@
 const MARCO = 'viewBox="0 0 240 140" role="img" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid slice"';
 const L = 'fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"';
 
-function robot(x, y, r = 13) {
+function nix(x, y, r = 14) {
   return `<g transform="translate(${x},${y})">
-    <ellipse cx="0" cy="${r * 1.05}" rx="${r * 1.15}" ry="${r * 0.35}" fill="currentColor" opacity=".25"/>
-    <rect x="${-r * 1.18}" y="${-r * 0.35}" width="${r * 0.25}" height="${r * 0.7}" rx="2" fill="currentColor" opacity=".75"/>
-    <rect x="${r * 0.93}" y="${-r * 0.35}" width="${r * 0.25}" height="${r * 0.7}" rx="2" fill="currentColor" opacity=".75"/>
-    <rect x="${-r}" y="${-r * 0.88}" width="${r * 2}" height="${r * 1.76}" rx="${r * 0.45}" fill="currentColor"/>
-    <rect x="${-r * 0.78}" y="${-r * 0.58}" width="${r * 1.56}" height="${r * 0.96}" rx="${r * 0.28}" fill="#070b18"/>
-    <circle cx="${-r * 0.36}" cy="${-r * 0.12}" r="${r * 0.2}" fill="#00f5d4"/>
-    <circle cx="${r * 0.36}" cy="${-r * 0.12}" r="${r * 0.2}" fill="#00f5d4"/>
-    <circle cx="${-r * 0.42}" cy="${-r * 0.18}" r="${r * 0.07}" fill="#ffffff"/>
-    <circle cx="${r * 0.3}" cy="${-r * 0.18}" r="${r * 0.07}" fill="#ffffff"/>
-    <path d="M${-r * 0.26} ${r * 0.18} Q0 ${r * 0.34} ${r * 0.26} ${r * 0.18}" fill="none" stroke="#00f5d4" stroke-width="1.8" stroke-linecap="round"/>
-    <path d="M0 ${-r * 0.88} v${-r * 0.42}" stroke="currentColor" stroke-width="2.5"/>
-    <circle cy="${-r * 1.35}" r="${r * 0.28}" fill="#ffc83d" opacity=".35"/>
-    <circle cy="${-r * 1.35}" r="${r * 0.16}" fill="#ffc83d"/>
+    <ellipse cx="0" cy="${r * 1.15}" rx="${r * 1.25}" ry="${r * 0.34}" fill="#00e5ff" opacity=".24"/>
+    <ellipse cx="0" cy="0" rx="${r * 1.55}" ry="${r * 1.35}" fill="#a855f7" opacity=".16"/>
+    <!-- Cola cósmica y píxeles de datos -->
+    <path d="M${-r * 0.36} ${r * 0.55} Q0 ${r * 1.55} ${r * 0.14} ${r * 1.35} Q${r * 0.42} ${r * 1.0} ${r * 0.34} ${r * 0.55} Z" fill="#7c3aed" opacity=".85"/>
+    <path d="M${-r * 0.14} ${r * 0.58} Q0 ${r * 1.15} ${r * 0.12} ${r * 1.08} Q${r * 0.16} ${r * 0.85} ${r * 0.14} ${r * 0.58} Z" fill="#00e5ff" opacity=".85"/>
+    <rect x="${-r * 1.48}" y="${-r * 0.92}" width="3.2" height="3.2" rx=".6" fill="#00e5ff" opacity=".8"/>
+    <rect x="${r * 1.22}" y="${-r * 0.88}" width="2.8" height="2.8" rx=".6" fill="#a855f7" opacity=".85"/>
+    <rect x="${-r * 1.25}" y="${r * 0.72}" width="2.8" height="2.8" rx=".6" fill="#a855f7" opacity=".75"/>
+    <rect x="${r * 1.12}" y="${r * 0.65}" width="3" height="3" rx=".6" fill="#00e5ff" opacity=".75"/>
+    <!-- Branquias de ajolote (3 a cada lado, morado con puntas cian) -->
+    <path d="M${-r * 0.78} ${-r * 0.28} Q${-r * 1.25} ${-r * 0.58} ${-r * 1.56} ${-r * 0.76}" fill="none" stroke="#a855f7" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M${-r * 0.84} ${r * 0.02} Q${-r * 1.32} ${-r * 0.05} ${-r * 1.62} ${-r * 0.12}" fill="none" stroke="#a855f7" stroke-width="3.1" stroke-linecap="round"/>
+    <path d="M${-r * 0.76} ${r * 0.3} Q${-r * 1.22} ${r * 0.44} ${-r * 1.48} ${r * 0.48}" fill="none" stroke="#a855f7" stroke-width="2.9" stroke-linecap="round"/>
+    <circle cx="${-r * 1.56}" cy="${-r * 0.76}" r="2.1" fill="#00e5ff"/>
+    <circle cx="${-r * 1.62}" cy="${-r * 0.12}" r="2.1" fill="#00e5ff"/>
+    <circle cx="${-r * 1.48}" cy="${r * 0.48}" r="1.9" fill="#00e5ff"/>
+    <path d="M${r * 0.78} ${-r * 0.28} Q${r * 1.25} ${-r * 0.58} ${r * 1.56} ${-r * 0.76}" fill="none" stroke="#a855f7" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M${r * 0.84} ${r * 0.02} Q${r * 1.32} ${-r * 0.05} ${r * 1.62} ${-r * 0.12}" fill="none" stroke="#a855f7" stroke-width="3.1" stroke-linecap="round"/>
+    <path d="M${r * 0.76} ${r * 0.3} Q${r * 1.22} ${r * 0.44} ${r * 1.48} ${r * 0.48}" fill="none" stroke="#a855f7" stroke-width="2.9" stroke-linecap="round"/>
+    <circle cx="${r * 1.56}" cy="${-r * 0.76}" r="2.1" fill="#00e5ff"/>
+    <circle cx="${r * 1.62}" cy="${-r * 0.12}" r="2.1" fill="#00e5ff"/>
+    <circle cx="${r * 1.48}" cy="${r * 0.48}" r="1.9" fill="#00e5ff"/>
+    <!-- Cabeza ovalada cósmica de Nix -->
+    <rect x="${-r * 0.96}" y="${-r * 0.76}" width="${r * 1.92}" height="${r * 1.52}" rx="${r * 0.72}" fill="#311d63" stroke="#00e5ff" stroke-width="2"/>
+    <!-- Núcleo de datos en la frente -->
+    <circle cx="0" cy="${-r * 0.32}" r="${r * 0.24}" fill="#00e5ff" opacity=".45"/>
+    <circle cx="0" cy="${-r * 0.32}" r="${r * 0.14}" fill="#ffffff"/>
+    <!-- Ojos brillantes cian y sonrisa -->
+    <ellipse cx="${-r * 0.4}" cy="${r * 0.02}" rx="${r * 0.2}" ry="${r * 0.16}" fill="#00e5ff"/>
+    <ellipse cx="${r * 0.4}" cy="${r * 0.02}" rx="${r * 0.2}" ry="${r * 0.16}" fill="#00e5ff"/>
+    <circle cx="${-r * 0.45}" cy="${-r * 0.02}" r="${r * 0.07}" fill="#ffffff"/>
+    <circle cx="${r * 0.35}" cy="${-r * 0.02}" r="${r * 0.07}" fill="#ffffff"/>
+    <path d="M${-r * 0.24} ${r * 0.3} Q0 ${r * 0.46} ${r * 0.24} ${r * 0.3}" fill="none" stroke="#e2d9f3" stroke-width="1.7" stroke-linecap="round"/>
   </g>`;
 }
 
 export const ILUSTRACIONES = {
-  // Mundo 1 · laboratorio (Fundamentos y Datos): cuadrícula isométrica neón, obstáculos con textura, estrella dorada y Robot1
-  1: `<svg ${MARCO} aria-label="Laboratorio con una cuadrícula y Robot1">
+  // Mundo 1 · laboratorio (Fundamentos y Datos): cuadrícula cósmica neón, obstáculos, estrella dorada y Nix el ajolote
+  1: `<svg ${MARCO} aria-label="Laboratorio cósmico con una cuadrícula y Nix el ajolote">
     <defs>
-      <radialGradient id="g-m1" cx="50%" cy="60%" r="65%">
-        <stop offset="0%" stop-color="currentColor" stop-opacity=".28"/>
-        <stop offset="100%" stop-color="#050814" stop-opacity="0"/>
+      <radialGradient id="g-m1" cx="42%" cy="55%" r="65%">
+        <stop offset="0%" stop-color="#a855f7" stop-opacity=".28"/>
+        <stop offset="55%" stop-color="currentColor" stop-opacity=".16"/>
+        <stop offset="100%" stop-color="#090616" stop-opacity="0"/>
       </radialGradient>
       <pattern id="p-m1" width="12" height="12" patternUnits="userSpaceOnUse">
         <circle cx="2" cy="2" r="1" fill="currentColor" opacity=".2"/>
       </pattern>
     </defs>
+    <rect width="240" height="140" fill="#120e24"/>
     <rect width="240" height="140" fill="url(#p-m1)"/>
     <rect width="240" height="140" fill="url(#g-m1)"/>
     ${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M${20 + i * 40} 14 V126" ${L} opacity=".28"/>`).join("")}
     ${[0, 1, 2, 3].map((i) => `<path d="M20 ${14 + i * 37} H220" ${L} opacity=".28"/>`).join("")}
     <rect x="20" y="14" width="200" height="112" rx="8" ${L} opacity=".45"/>
-    <rect x="102" y="53" width="36" height="33" rx="5" fill="currentColor" opacity=".22" stroke="currentColor" stroke-width="1.8"/>
+    <rect x="102" y="53" width="36" height="33" rx="5" fill="#35285e" stroke="#a855f7" stroke-width="1.8" opacity=".85"/>
     <path d="M106 82 L134 57 M118 84 L136 68" stroke="currentColor" stroke-width="1.5" opacity=".4"/>
-    <rect x="142" y="90" width="36" height="34" rx="5" fill="currentColor" opacity=".22" stroke="currentColor" stroke-width="1.8"/>
-    <path d="M60 70 H92 V32 H194" fill="none" stroke="#ffc83d" stroke-width="2.2" stroke-dasharray="4 4" opacity=".8"/>
-    ${robot(60, 69)}
+    <rect x="142" y="90" width="36" height="34" rx="5" fill="#35285e" stroke="#a855f7" stroke-width="1.8" opacity=".85"/>
+    <path d="M68 70 H92 V32 H194" fill="none" stroke="#ffc83d" stroke-width="2.2" stroke-dasharray="4 4" opacity=".85"/>
+    ${nix(58, 69)}
     <g transform="translate(200,33)">
       <circle r="15" fill="#ffc83d" opacity=".22"/>
       <polygon points="0,-11 3.2,-3.5 11.2,-2.6 5.2,2.8 6.9,10.7 0,6.6 -6.9,10.7 -5.2,2.8 -11.2,-2.6 -3.2,-3.5" fill="#ffc83d" stroke="#fff3b0" stroke-width="1"/>

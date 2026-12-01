@@ -320,8 +320,9 @@ export class Validator {
   }
 
   validarLlamadaMetodo(nodo, comoExpresion) {
-    const { objeto, metodos } = this.biblioteca;
-    if (nodo.objeto !== objeto) {
+    const { objeto, alias = [], metodos } = this.biblioteca;
+    const objetoValido = objeto && (nodo.objeto === objeto || alias.includes(nodo.objeto));
+    if (!objetoValido) {
       throw Errores.objetoNoExiste(nodo.objeto, objeto, nodo.linea);
     }
     const definicion = metodos[nodo.metodo];
@@ -346,7 +347,7 @@ export class Validator {
       if (info.t === "texto" || info.t === "logico") throw Errores.accionNecesitaNumero(nodo.metodo, nodo.linea, objeto);
     }
 
-    if (objeto === "robot1" && nodo.metodo === "girar" && nodo.argumentos.length > 0) {
+    if ((objeto === "nix" || objeto === "robot1") && nodo.metodo === "girar" && nodo.argumentos.length > 0) {
       const arg = nodo.argumentos[0];
       if (arg.tipo === "Texto" && !esDireccionValida(arg.valor)) {
         throw Errores.direccionInvalida(arg.valor, nodo.linea);

@@ -7,15 +7,15 @@
   "concepto_evaluado": "parametros",
   "narrativa": "El valor entre paréntesis es lo que hace que una misma instrucción sirva para muchas cosas.",
   "ensena": [
-    "robot1.retroceder(n)"
+    "nix.retroceder(n)"
   ],
   "fases": [
     {
       "id": "4.1",
       "tipo": "EXPLORAR",
       "titulo": "Ir y volver",
-      "enunciado": "Instrucción nueva: robot1.retroceder(n) mueve a Robot1 hacia atrás SIN cambiar hacia dónde mira. Ejecuta y compara con avanzar().",
-      "codigoInicial": "robot1.avanzar(3)\nrobot1.retroceder(1)",
+      "enunciado": "Instrucción nueva: nix.retroceder(n) mueve a Nix hacia atrás SIN cambiar hacia dónde mira. Ejecuta y compara con avanzar().",
+      "codigoInicial": "nix.avanzar(3)\nnix.retroceder(1)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar",
@@ -33,8 +33,8 @@
       "id": "4.2",
       "tipo": "PREDECIR",
       "titulo": "Predice los dos tramos",
-      "enunciado": "Robot1 está en (0,0) mirando al este. Tras avanzar(4), girar(\"sur\") y avanzar(1), ¿dónde queda?",
-      "codigoInicial": "robot1.avanzar(4)\nrobot1.girar(\"sur\")\nrobot1.avanzar(1)",
+      "enunciado": "Nix está en (0,0) mirando al este. Tras avanzar(4), girar(\"sur\") y avanzar(1), ¿dónde queda?",
+      "codigoInicial": "nix.avanzar(4)\nnix.girar(\"sur\")\nnix.avanzar(1)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar",
@@ -58,7 +58,7 @@
       "validacion": {
         "tipo": "ejecutado"
       },
-      "retroalimentacion": "Así es: 4 al este y 1 al sur dejan a Robot1 en (4,1).",
+      "retroalimentacion": "Así es: 4 al este y 1 al sur dejan a Nix en (4,1).",
       "pistas": [
         "El primer número es la columna; el segundo, la fila."
       ]
@@ -69,7 +69,7 @@
       "titulo": "Elige bien cada argumento",
       "enunciado": "La meta está en (4,1). Llega usando dos avanzar() y un girar(), eligiendo el número correcto en cada uno.",
       "codigoInicial": "",
-      "solucionReferencia": "robot1.avanzar(4)\nrobot1.girar(\"sur\")\nrobot1.avanzar(1)",
+      "solucionReferencia": "nix.avanzar(4)\nnix.girar(\"sur\")\nnix.avanzar(1)",
       "instruccionesPermitidas": [],
       "metodosPermitidos": [
         "avanzar",

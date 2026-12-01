@@ -4,7 +4,7 @@
   "nombre": "Proyecto libre",
   "concepto": "proyecto final de CodeQuest",
   "concepto_evaluado": "jefe_mundo_5",
-  "narrativa": "Robot1 llega al Laboratorio de creación: un taller con planos holográficos donde ya no hay lecciones, solo proyectos. Aquí se junta todo lo aprendido.",
+  "narrativa": "Nix llega al Laboratorio de creación: un taller con planos holográficos donde ya no hay lecciones, solo proyectos. Aquí se junta todo lo aprendido.",
   "narrativaSiguienteMundo": "¡Felicidades, has completado CodeQuest! Ahora piensas como un programador.",
   "escenario": {
     "tipo": "nucleo"

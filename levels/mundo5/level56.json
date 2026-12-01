@@ -4,7 +4,7 @@
   "nombre": "La máquina expendedora",
   "concepto": "proyecto: input, if y cálculos",
   "concepto_evaluado": "proyecto_expendedora",
-  "narrativa": "Robot1 llega al Laboratorio de creación: un taller con planos holográficos donde ya no hay lecciones, solo proyectos. Aquí se junta todo lo aprendido.",
+  "narrativa": "Nix llega al Laboratorio de creación: un taller con planos holográficos donde ya no hay lecciones, solo proyectos. Aquí se junta todo lo aprendido.",
   "escenario": {
     "tipo": "expendedora"
   },

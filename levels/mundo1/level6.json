@@ -5,7 +5,7 @@
   "ordinal": 6,
   "concepto": "variables y reasignación (ahorro = ahorro + mesada)",
   "concepto_evaluado": "reasignacion_variables",
-  "narrativa": "Robot1 salió del laboratorio y llegó al pueblo. Sus habitantes tienen problemas reales que se resuelven con datos. Lupita quiere juntar $400 en su alcancía en 4 semanas. Una variable será su alcancía: una caja con nombre que guarda el dinero.",
+  "narrativa": "Nix salió del laboratorio y llegó al pueblo. Sus habitantes tienen problemas reales que se resuelven con datos. Lupita quiere juntar $400 en su alcancía en 4 semanas. Una variable será su alcancía: una caja con nombre que guarda el dinero.",
   "escenario": {
     "tipo": "alcancia",
     "variable": "ahorro",

@@ -66,13 +66,13 @@ export class EscenarioLaboratorio extends EscenarioBase {
     return "Mundo 2D · Laboratorio";
   }
   get tituloEstado() {
-    return "Estado de Robot1";
+    return "Estado de Nix";
   }
   get textoObserva() {
-    return "Ejecuta el código y observa qué hace Robot1.";
+    return "Ejecuta el código y observa qué hace Nix.";
   }
   get textoProtagonista() {
-    return "Robot1";
+    return "Nix";
   }
   get etiquetaObjetivo() {
     const o = this.config.objetivoPosicion;

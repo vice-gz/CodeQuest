@@ -1,20 +1,7 @@
 /* ============================================================
-   panels.css — Paneles en vivo: Salida, Memoria, Estado de Nix/Robot1,
+   panels.css — Paneles en vivo: Salida, Memoria, Estado de Nix,
    Diccionario, Tour guiado y Transición de mundos (Paleta Cyber-Mágico).
    ============================================================ */
-
-:root {
-  --fondo-principal: #120E24;
-  --fondo-panel: #1E1836;
-  --fondo-editor: #0A0813;
-  --barra-titulo: #2A2148;
-  --texto-principal: #E2D9F3;
-  --texto-tenue: #9C8DB8;
-  --acento-cian: #00E5FF;
-  --acento-morado: #A855F7;
-  --borde-panel: #4C3A82;
-  --borde-sombra: #06040D;
-}
 
 .panel-lateral {
   padding-bottom: 16px;
@@ -171,12 +158,14 @@ body[data-mundo="2"] .panel-mundo .lienzo-envoltura {
   border-color: var(--acento-morado);
 }
 
-/* Botón Ejecutar en color --acento-cian con texto oscuro para resaltar sobre el fondo morado */
+/* Botón Ejecutar (fuente única): cian brillante Cyber-Mágico sobre fondo morado */
 #btn-ejecutar,
 .boton.boton-ejecutar {
   background: linear-gradient(135deg, var(--acento-cian) 0%, #5CEEFF 100%);
   color: var(--borde-sombra);
-  border-color: transparent;
+  border-color: rgba(255, 255, 255, 0.28);
+  padding: 10px 20px;
+  font-size: 0.95rem;
   font-weight: 800;
   box-shadow: 0 4px 0 #007B99, 0 0 22px -3px rgba(0, 229, 255, 0.72);
 }
@@ -190,6 +179,46 @@ body[data-mundo="2"] .panel-mundo .lienzo-envoltura {
 #btn-ejecutar:active:not(:disabled),
 .boton.boton-ejecutar:active:not(:disabled) {
   box-shadow: 0 1px 0 #007B99;
+}
+
+#btn-ejecutar:disabled,
+.boton.boton-ejecutar:disabled {
+  background: #173B4D;
+  color: #7DB8C7;
+  border-color: transparent;
+  box-shadow: none;
+  cursor: progress;
+}
+
+.boton-ejecutar .atajo {
+  margin-left: 5px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: rgba(6, 4, 13, 0.16);
+  border: 1px solid rgba(6, 4, 13, 0.28);
+  font-family: var(--fuente-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.boton-reiniciar {
+  background: linear-gradient(180deg, #322756 0%, var(--barra-titulo) 100%);
+  color: var(--texto-principal);
+  border: 1.5px solid var(--borde-panel);
+  padding: 10px 16px;
+  font-size: 0.9rem;
+}
+
+.boton-reiniciar:hover:not(:disabled) {
+  border-color: var(--mundo-acento, var(--acento-cian));
+  background: #3A2D66;
+  color: #ffffff;
+}
+
+@media (max-width: 520px) {
+  .boton-ejecutar .atajo {
+    display: none;
+  }
 }
 
 /* ---------- Entrada interactiva ---------- */
@@ -253,22 +282,6 @@ body[data-mundo="2"] .panel-mundo .lienzo-envoltura {
 }
 
 /* ---------- Diccionario ---------- */
-
-.boton-barra {
-  background: rgba(20, 28, 60, 0.85);
-  border-color: var(--borde);
-  color: var(--texto);
-  padding: 8px 13px;
-  font-size: 0.82rem;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.boton-barra:hover {
-  border-color: var(--mundo-acento, var(--teal));
-  background: var(--panel-alt);
-}
 
 .dic-contador {
   font-family: var(--fuente-mono);

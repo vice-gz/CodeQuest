@@ -1088,13 +1088,13 @@ await prueba("BOTONES DE INSERCIÓN: cada instrucción disponible es un botón q
   j.cerrar();
 });
 
-await prueba("BOTONES DE INSERCIÓN: en un nivel de robot insertan los métodos del robot (robot1.avanzar())", async () => {
+await prueba("BOTONES DE INSERCIÓN: en un nivel de laboratorio insertan los métodos de Nix (nix.avanzar())", async () => {
   const j = await abrirDemo(1, 2);
   await j.arrancado();
   const metodos = [...j.w.document.querySelectorAll("#lista-instrucciones .chip-insertable[data-metodo]")].map((b) => b.dataset.metodo);
   assert.ok(metodos.includes("avanzar"));
   j.w.document.querySelector('#lista-instrucciones .chip-insertable[data-metodo="avanzar"]').click();
-  assert.match(j.$("editor-codigo").value, /robot1\.avanzar\(\)$/);
+  assert.match(j.$("editor-codigo").value, /nix\.avanzar\(\)$/);
   j.cerrar();
 });
 
@@ -1200,7 +1200,7 @@ await prueba("Laboratorio Libre: ejecuta sin validar y no toca la base de datos"
   const j = await abrir({ url: "juego.html?modo=sandbox", bd });
   await j.arrancado();
   const antes = JSON.stringify(bd.tablas);
-  j.escribir("x = 5\nprint(x)\nrobot1.avanzar(3)");
+  j.escribir("x = 5\nprint(x)\nnix.avanzar(3)");
   await j.ejecutar();
   assert.match(j.feedback(), /Programa ejecutado/);
   assert.equal(JSON.stringify(bd.tablas), antes, "no debe escribir nada");

@@ -4,7 +4,7 @@
   "nombre": "Construyendo máquinas",
   "concepto": "definir una función con def",
   "concepto_evaluado": "funciones_definicion",
-  "narrativa": "Al otro lado de la puerta hay una fábrica de robots gigante. Aquí nadie repite el trabajo a mano: se construyen máquinas que reciben materiales, los procesan y entregan un producto terminado. Robot1 aprenderá a construir las suyas.",
+  "narrativa": "Al otro lado de la puerta hay una fábrica de robots gigante. Aquí nadie repite el trabajo a mano: se construyen máquinas que reciben materiales, los procesan y entregan un producto terminado. Nix aprenderá a construir las suyas.",
   "escenario": {
     "tipo": "fabrica",
     "ancho": 8,

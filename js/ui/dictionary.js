@@ -20,33 +20,33 @@ export const CATALOGO = [
   },
   {
     id: "avanzar",
-    firma: "robot1.avanzar(n)",
+    firma: "nix.avanzar(n)",
     categoria: "Movimiento",
-    descripcion: "Robot1 avanza n casillas en la dirección a la que mira.",
+    descripcion: "Nix avanza n casillas en la dirección a la que mira.",
     desbloqueaEn: "2.1",
   },
   {
     id: "hablar",
-    firma: 'robot1.hablar("texto")',
+    firma: 'nix.hablar("texto")',
     categoria: "Salida",
     descripcion:
-      "Robot1 dice un texto: aparece una burbuja en el mundo 2D y una línea en Salida. No es lo mismo que print().",
+      "Nix dice un texto: aparece una burbuja en el mundo 2D y una línea en Salida. No es lo mismo que print().",
     desbloqueaEn: "3.1",
   },
   {
     id: "girar",
-    firma: 'robot1.girar(direccion)',
+    firma: 'nix.girar(direccion)',
     categoria: "Movimiento",
     descripcion:
-      'Cambia hacia dónde mira Robot1. Direcciones válidas: "norte", "sur", "este", "oeste".',
+      'Cambia hacia dónde mira Nix. Direcciones válidas: "norte", "sur", "este", "oeste".',
     desbloqueaEn: "3.3",
   },
   {
     id: "retroceder",
-    firma: "robot1.retroceder(n)",
+    firma: "nix.retroceder(n)",
     categoria: "Movimiento",
     descripcion:
-      "Robot1 retrocede n casillas sin cambiar la dirección a la que mira.",
+      "Nix retrocede n casillas sin cambiar la dirección a la que mira.",
     desbloqueaEn: "4.1",
   },
   {
@@ -81,9 +81,9 @@ export const CATALOGO = [
   },
   {
     id: "recoger",
-    firma: "robot1.recoger()",
+    firma: "nix.recoger()",
     categoria: "Objetos",
-    descripcion: "Recoge el objeto que haya en la casilla donde está Robot1.",
+    descripcion: "Recoge el objeto que haya en la casilla donde está Nix.",
     desbloqueaEn: "9.1",
   },
   {
@@ -162,23 +162,23 @@ export const CATALOGO = [
   },
   {
     id: "energia",
-    firma: "robot1.energia()",
+    firma: "nix.energia()",
     categoria: "Estado",
-    descripcion: "Devuelve la energía que le queda a Robot1. Pruébala en el Laboratorio Libre.",
+    descripcion: "Devuelve la energía que le queda a Nix. Pruébala en el Laboratorio Libre.",
     desbloqueaEn: "9.3",
   },
   {
     id: "posicion",
-    firma: "robot1.posicion()",
+    firma: "nix.posicion()",
     categoria: "Estado",
-    descripcion: "Devuelve la posición actual de Robot1 como (columna,fila). Pruébala en el Laboratorio Libre.",
+    descripcion: "Devuelve la posición actual de Nix como (columna,fila). Pruébala en el Laboratorio Libre.",
     desbloqueaEn: "9.3",
   },
   {
     id: "mirar",
-    firma: "robot1.mirar()",
+    firma: "nix.mirar()",
     categoria: "Estado",
-    descripcion: "Devuelve la dirección hacia la que mira Robot1. Pruébala en el Laboratorio Libre.",
+    descripcion: "Devuelve la dirección hacia la que mira Nix. Pruébala en el Laboratorio Libre.",
     desbloqueaEn: "9.3",
   },
   // ----- Decisiones (Mundo 1 y Mundo 2) -----

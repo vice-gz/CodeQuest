@@ -53,7 +53,7 @@
         },
         {
           "id": "c",
-          "texto": "Hace avanzar a Robot1"
+          "texto": "Hace avanzar a Nix"
         }
       ],
       "respuestaCorrecta": "a",
@@ -97,9 +97,9 @@
       "id": "7.4",
       "tipo": "RESOLVER",
       "titulo": "Tú marcas el rumbo",
-      "enunciado": "En Python, input() SIEMPRE lee texto, incluso si escribes un número. Para contar casillas necesitas un número entero: conviértelo con int(input()). Haz que Robot1 avance las casillas que teclees, luego gire al sur y avance 1, para llegar a (3,1). Escribe 3 cuando se te pida.",
+      "enunciado": "En Python, input() SIEMPRE lee texto, incluso si escribes un número. Para contar casillas necesitas un número entero: conviértelo con int(input()). Haz que Nix avance las casillas que teclees, luego gire al sur y avance 1, para llegar a (3,1). Escribe 3 cuando se te pida.",
       "codigoInicial": "",
-      "solucionReferencia": "robot1.avanzar(int(input()))\nrobot1.girar(\"sur\")\nrobot1.avanzar(1)",
+      "solucionReferencia": "nix.avanzar(int(input()))\nnix.girar(\"sur\")\nnix.avanzar(1)",
       "instruccionesPermitidas": [
         "input",
         "int"
@@ -111,7 +111,7 @@
       "entradasEstudiante": [
         "3"
       ],
-      "etiquetaEntrada": "¿Cuántas casillas avanza Robot1 al este?",
+      "etiquetaEntrada": "¿Cuántas casillas avanza Nix al este?",
       "validacion": {
         "tipo": "posicion",
         "valorEsperado": [
@@ -119,14 +119,14 @@
           1
         ]
       },
-      "retroalimentacion": "Un valor que tú escribiste (convertido con int()) controló el movimiento de Robot1, sin estar en el código.",
+      "retroalimentacion": "Un valor que tú escribiste (convertido con int()) controló el movimiento de Nix, sin estar en el código.",
       "pistas": [
         "Puedes poner int(input()) como argumento de avanzar().",
         "Después gira al sur y avanza 1."
       ],
-      "mensajeNoLogrado": "Robot1 debe terminar en (3,1) usando el valor que escribes en la terminal.",
+      "mensajeNoLogrado": "Nix debe terminar en (3,1) usando el valor que escribes en la terminal.",
       "solucionesIncorrectas": [
-        "robot1.avanzar(input())\nrobot1.girar(\"sur\")\nrobot1.avanzar(1)"
+        "nix.avanzar(input())\nnix.girar(\"sur\")\nnix.avanzar(1)"
       ],
       "max_lineas_recomendadas": 3
     }

@@ -10,6 +10,7 @@
 
 import { EscenarioBase } from "./base.js";
 import { paletaDe } from "../paletas.js";
+import { rr, dibujarMascota, FUENTE } from "./dibujo.js";
 
 export class EscenarioDiagrama extends EscenarioBase {
   constructor(config, opciones) {
@@ -29,10 +30,10 @@ export class EscenarioDiagrama extends EscenarioBase {
     return "Antes de empezar · El pasillo";
   }
   get textoObserva() {
-    return "Haz clic en las tarjetas en el orden correcto y mira qué hace Robot1.";
+    return "Haz clic en las tarjetas en el orden correcto y mira qué hace Nix.";
   }
   get textoProtagonista() {
-    return "Robot1";
+    return "Nix";
   }
 
   reiniciarModelo() {
@@ -124,9 +125,18 @@ export class EscenarioDiagrama extends EscenarioBase {
     if (!this.dibuja) return;
     const { w, h } = this.dimensiones();
     const ctx = this.ctx;
-    const p = this.p;
     ctx.clearRect(0, 0, w, h);
-    ctx.fillStyle = "#0a0d14";
+
+    // Fondo cósmico Cyber-Mágico (consistente con el laboratorio de Nix)
+    const grad = ctx.createLinearGradient(0, 0, 0, h);
+    if (grad && grad.addColorStop) {
+      grad.addColorStop(0, "#1A1333");
+      grad.addColorStop(0.6, "#120E24");
+      grad.addColorStop(1, "#0A0813");
+      ctx.fillStyle = grad;
+    } else {
+      ctx.fillStyle = "#120E24";
+    }
     ctx.fillRect(0, 0, w, h);
 
     const margen = 16;
@@ -134,57 +144,70 @@ export class EscenarioDiagrama extends EscenarioBase {
     const x0 = (w - celda * this.largo) / 2;
     const y0 = h / 2 - celda / 2 + 8;
 
-    // piso del pasillo
+    // Piso del pasillo cósmico
     for (let i = 0; i < this.largo; i++) {
-      ctx.fillStyle = i % 2 ? "rgba(94, 234, 212, 0.07)" : "rgba(94, 234, 212, 0.12)";
-      ctx.fillRect(x0 + i * celda, y0 + celda * 0.62, celda, celda * 0.38);
-      ctx.strokeStyle = "rgba(94, 234, 212, 0.25)";
-      ctx.strokeRect(x0 + i * celda + 0.5, y0 + celda * 0.62 + 0.5, celda - 1, celda * 0.38 - 1);
+      ctx.fillStyle = i % 2 ? "#1E1836" : "#251D42";
+      ctx.strokeStyle = "#4C3A82";
+      ctx.lineWidth = 1.6;
+      rr(ctx, x0 + i * celda + 2, y0 + celda * 0.62, celda - 4, celda * 0.38, 6);
+      ctx.fill();
+      ctx.stroke();
     }
 
-    // llave
+    // Llave
     if (this.llaveX !== null && !this.llaveRecogida) {
-      ctx.font = `${celda * 0.5}px sans-serif`;
+      ctx.font = `${celda * 0.48}px sans-serif`;
       ctx.textAlign = "center";
-      ctx.fillStyle = "#fbbf24";
-      ctx.fillText("🔑", x0 + (this.llaveX + 0.5) * celda, y0 + celda * 0.58);
+      ctx.fillStyle = "#ffc83d";
+      ctx.fillText("🔑", x0 + (this.llaveX + 0.5) * celda, y0 + celda * 0.54);
     }
 
-    // puerta (se levanta al abrirse)
+    // Puerta (se levanta al abrirse)
     const px = x0 + this.puertaX * celda;
     const alto = celda * 0.95 * (1 - 0.82 * this.aperturaVisual);
-    ctx.fillStyle = this.aperturaVisual > 0.5 ? "#86efac" : "#b45309";
-    ctx.fillRect(px + celda * 0.2, y0 + celda * 0.62 - alto, celda * 0.6, alto);
-    ctx.strokeStyle = "#fde68a";
-    ctx.strokeRect(px + celda * 0.2 + 0.5, y0 + celda * 0.62 - alto + 0.5, celda * 0.6 - 1, alto - 1);
-    ctx.fillStyle = "#e2e8f0";
-    ctx.font = `${Math.max(11, celda * 0.2)}px sans-serif`;
+    ctx.fillStyle = this.aperturaVisual > 0.5 ? "#22f57a" : "#7c3aed";
+    ctx.strokeStyle = this.aperturaVisual > 0.5 ? "#a7f070" : "#00E5FF";
+    ctx.lineWidth = 2;
+    rr(ctx, px + celda * 0.2, y0 + celda * 0.62 - alto, celda * 0.6, Math.max(8, alto), 6);
+    ctx.fill();
+    ctx.stroke();
+    ctx.fillStyle = "#E2D9F3";
+    ctx.font = `600 ${Math.max(11, celda * 0.19)}px ${FUENTE}`;
     ctx.textAlign = "center";
-    ctx.fillText(this.puertaAbierta ? "abierta" : "puerta", px + celda / 2, y0 + celda * 0.62 + celda * 0.3);
+    ctx.fillText(this.puertaAbierta ? "abierta" : "puerta", px + celda / 2, y0 + celda * 0.62 + celda * 0.28);
 
-    // Robot1
+    // Nix (el ajolote cósmico)
     const sacudida = this.golpe * celda * 0.18;
     const rx = x0 + (this.visualX + 0.5) * celda + sacudida;
     const ry = y0 + celda * 0.34;
-    ctx.fillStyle = this.golpe > 0.05 ? "#f87171" : this.encendido ? p.acento : "#475569";
-    ctx.beginPath();
-    ctx.arc(rx, ry, celda * 0.28, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.fillStyle = this.encendido ? "#08121c" : "#1e293b";
-    ctx.beginPath();
-    ctx.arc(rx - celda * 0.09, ry - celda * 0.04, celda * 0.05, 0, Math.PI * 2);
-    ctx.arc(rx + celda * 0.09, ry - celda * 0.04, celda * 0.05, 0, Math.PI * 2);
-    ctx.fill();
+    const radio = Math.max(12, celda * 0.24);
+    ctx.save();
+    if (!this.encendido) ctx.globalAlpha = 0.55;
+    dibujarMascota(ctx, rx, ry, radio, {
+      color: this.golpe > 0.05 ? "#FF5470" : this.encendido ? "#00E5FF" : "#9C8DB8",
+      acento: this.encendido ? "#A855F7" : "#4C3A82",
+      mirada: 0.6,
+      anim: this.encendido ? null : 0,
+      estado: this.golpe > 0.05 ? "error" : this.puertaAbierta ? "exito" : "normal",
+    });
+    ctx.restore();
+    if (!this.encendido) {
+      ctx.fillStyle = "#C4B5FD";
+      ctx.font = `700 ${Math.max(11, celda * 0.22)}px ${FUENTE}`;
+      ctx.textAlign = "center";
+      ctx.fillText("zZ", rx + radio * 1.15, ry - radio * 0.85);
+    }
     if (this.llaveRecogida && this.llaveX !== null) {
       ctx.font = `${celda * 0.3}px sans-serif`;
-      ctx.fillText("🔑", rx + celda * 0.22, ry - celda * 0.22);
+      ctx.textAlign = "center";
+      ctx.fillText("🔑", rx + radio * 1.2, ry - radio * 0.8);
     }
 
     if (this.mensaje) {
-      ctx.fillStyle = "#fecaca";
-      ctx.font = `700 ${Math.max(18, celda * 0.38)}px sans-serif`;
+      ctx.fillStyle = "#ffb8c4";
+      ctx.font = `700 ${Math.max(18, celda * 0.36)}px ${FUENTE}`;
       ctx.textAlign = "center";
-      ctx.fillText(this.mensaje, w / 2, y0 - celda * 0.2);
+      ctx.fillText(this.mensaje, w / 2, Math.max(24, y0 - celda * 0.14));
     }
   }
 }

@@ -4,7 +4,7 @@
   "nombre": "Pasarse de 21",
   "concepto": "condicional if",
   "concepto_evaluado": "condicional_if",
-  "narrativa": "Robot1 cruza la puerta y entra a la Sala de Estrategia: una mesa de cartas holográfica que solo se abre ante quien sabe tomar decisiones.",
+  "narrativa": "Nix cruza la puerta y entra a la Sala de Estrategia: una mesa de cartas holográfica que solo se abre ante quien sabe tomar decisiones.",
   "escenario": {
     "tipo": "cartas"
   },

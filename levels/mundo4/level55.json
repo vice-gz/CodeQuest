@@ -4,8 +4,8 @@
   "nombre": "El Gran Ensamblaje",
   "concepto": "integración del Mundo 4",
   "concepto_evaluado": "jefe_mundo_4",
-  "narrativa": "Llegó el pedido más grande de la historia de la fábrica: un Robot1 gigante. Nadie te dirá cómo hacerlo: tendrás que dividirlo en máquinas.",
-  "narrativaSiguienteMundo": "¡El Robot1 gigante está completo y la fábrica es un éxito! Robot1 ya sabe dividir un problema en máquinas. Ahora le espera el último desafío: el Mundo 5, el taller donde construirá proyectos completos por su cuenta.",
+  "narrativa": "Llegó el pedido más grande de la historia de la fábrica: un Mecha-Nix gigante. Nadie te dirá cómo hacerlo: tendrás que dividirlo en máquinas.",
+  "narrativaSiguienteMundo": "¡El Mecha-Nix gigante está completo y la fábrica es un éxito! Nix ya sabe dividir un problema en máquinas. Ahora le espera el último desafío: el Mundo 5, el taller donde construirá proyectos completos por su cuenta.",
   "escenario": {
     "tipo": "fabrica",
     "ancho": 8,
@@ -29,7 +29,7 @@
       "id": "55.1",
       "tipo": "RESOLVER",
       "titulo": "El Gran Ensamblaje",
-      "enunciado": "¡El pedido final! La fábrica debe construir un Robot1 gigante. Define EXACTAMENTE tres funciones: cabeza(), brazos() y piernas() (cada una muestra con print un mensaje de lo que ensambla) y llámalas, una vez cada una, en ese orden. El robot gigante se irá armando mientras tu código se ejecuta.",
+      "enunciado": "¡El pedido final! La fábrica debe construir un Mecha-Nix gigante. Define EXACTAMENTE tres funciones: cabeza(), brazos() y piernas() (cada una muestra con print un mensaje de lo que ensambla) y llámalas, una vez cada una, en ese orden. El robot gigante se irá armando mientras tu código se ejecuta.",
       "codigoInicial": "",
       "solucionReferencia": "def cabeza():\n    print(\"Cabeza lista\")\ndef brazos():\n    print(\"Brazos listos\")\ndef piernas():\n    print(\"Piernas listas\")\ncabeza()\nbrazos()\npiernas()",
       "instruccionesPermitidas": [

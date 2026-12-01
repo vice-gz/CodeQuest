@@ -6,8 +6,9 @@
 //   retorna:  el método devuelve un valor y se puede usar dentro de una expresión
 
 export const BIBLIOTECA_ROBOT = {
-  objeto: "robot1",
-  nombreParaMensajes: "Robot1",
+  objeto: "nix",
+  alias: ["robot1"],
+  nombreParaMensajes: "Nix",
   metodos: {
     hablar: {},
     avanzar: { numerico: true },
